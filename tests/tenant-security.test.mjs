@@ -233,6 +233,7 @@ test("Registro autónomo y separación entre proveedor y operadoras", async (t) 
         ],
         ["/contracts", "POST", {}],
         ["/entitlements", "POST", {}],
+        ["/operators/no-existe/activate", "POST", {}],
         ["/evidence", "POST", {}],
         ["/invoices", "POST", {}],
         ["/games/koi-dorado/versions", "POST", {}],

@@ -31,6 +31,9 @@ export const roles = {
     "support.write",
     "invoice.write",
     "settings.write",
+    // The owner may approve on their own (single-owner setup); it is audited.
+    "contract.approve",
+    "evidence.write",
   ],
   reviewer: [
     "catalog.approve",

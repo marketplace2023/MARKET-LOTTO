@@ -234,7 +234,7 @@ export function AuthGate({
                   name: "password",
                   label: setup || invite ? "Crea una contraseña" : "Contraseña",
                   type: "password",
-                  placeholder: "Mínimo 12 caracteres",
+                  placeholder: "Mínimo 8 caracteres",
                 },
               ]}
             />

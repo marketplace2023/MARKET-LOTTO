@@ -15,7 +15,7 @@ Tres niveles, y cada cuenta pertenece a uno solo: la **plataforma** (proveedor),
 | agency_admin     | Agencia     | Su agencia                  | Invitar y suspender miembros de su agencia, soporte hacia su operadora                                     |
 | agency_staff     | Agencia     | Su agencia                  | Lectura y demos de los juegos asignados                                                                    |
 
-El acceso usa correo y contraseña. El administrador del proveedor no recibe los permisos de aprobación de contenido ni contratos. El autor de una versión o contrato no puede aprobarlo. No hay API ordinaria para editar o borrar auditoría.
+El acceso usa correo y contraseña. El administrador de la plataforma puede aprobar sus propios contratos y registrar evidencia de cumplimiento. **Aprobar y activar** exige seleccionar un contrato de esa operadora cuyas fechas incluyan el día actual y aportar una referencia de cumplimiento con vencimiento válido si no existe evidencia aprobada y vigente. El contrato, la evidencia y la activación se registran en una transacción con auditoría. La revisión de versiones de terceros requiere un revisor distinto de su autor. La auditoría es de solo lectura en la API.
 
 ## Espacios separados
 

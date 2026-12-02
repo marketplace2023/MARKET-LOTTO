@@ -450,6 +450,51 @@ test("Aceptación del ecosistema B2B con dos operadoras aisladas", async (t) => 
       });
       assert.equal(c.status, 201, JSON.stringify(c.data));
       contract = c.data.id;
+      const activate = `/operators/${a().id}/activate`;
+      assert.equal(
+        (await reviewer(activate, "POST", { contract_id: contract })).status,
+        403,
+      );
+      assert.equal(
+        (
+          await admin(`/operators/${b().id}/activate`, "POST", {
+            contract_id: contract,
+          })
+        ).status,
+        400,
+      );
+      assert.equal(
+        (
+          await admin(activate, "POST", {
+            contract_id: contract,
+            reason: "Evidencia ausente",
+          })
+        ).status,
+        400,
+      );
+      assert.equal(
+        (
+          await admin(activate, "POST", {
+            contract_id: contract,
+            reason: "Evidencia vencida",
+            evidence_reference: "EVIDENCIA-QA",
+            evidence_expires_at: start,
+          })
+        ).status,
+        400,
+      );
+      assert.equal(
+        db.get("SELECT status FROM contracts WHERE id=?", [contract]).status,
+        "draft",
+      );
+      assert.equal(
+        db.get("SELECT status FROM operators WHERE id=?", [a().id]).status,
+        "configured",
+      );
+      assert.equal(
+        db.get("SELECT id FROM evidence WHERE tenant_id=?", [a().id]),
+        undefined,
+      );
       assert.equal(
         (
           await admin("/entitlements", "POST", {

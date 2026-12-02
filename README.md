@@ -38,9 +38,9 @@ npm start
 ## Primer recorrido
 
 1. Abre la consola de administración (5174) y crea la cuenta inicial del proveedor en `#/configuracion-inicial`.
-2. En **Equipo y permisos**, invita a una revisora (**Revisor de cumplimiento**). El enlace se abre en la misma consola; no se envía correo.
+2. Si otra persona revisará contratos, invítala como **Revisor de cumplimiento** desde **Equipo y permisos**. La consola genera un enlace para compartir.
 3. En el marketplace (5173), **Registrar operadora** crea una operadora y su cuenta. También puedes compartir el enlace desde **Invitar operadora** en la consola.
-4. En la consola de administración registra un contrato para la operadora; la revisora lo aprueba y registra su evidencia de cumplimiento. Activa la operadora y concédele juegos.
+4. Registra un contrato para la operadora. Desde **Contratos → Aprobar y activar**, el administrador registra el motivo y, si hace falta, la referencia y el vencimiento de la evidencia de cumplimiento. Luego usa **Derechos de acceso → Conceder acceso**.
 5. En la consola de operadoras (5175), **Mis agencias → Nueva agencia**, asígnale juegos e invita a su responsable. El enlace de invitación abre el portal de agencias (5176).
 6. La agencia acepta la invitación, crea su contraseña y ve solo los juegos que su operadora le asignó.
 
@@ -54,6 +54,7 @@ npm run test:e2e     # Build + recorrido de navegador por los cuatro orígenes (
 npm run lint         # Análisis estático
 npm run build        # TypeScript y compilación de las cuatro apps en dist/
 npm run backup       # Snapshot local con fecha en backups/
+npm run reset-password -- correo@ejemplo.com nueva-clave   # Restablece una contraseña (mín. 8); reinicia el servidor después
 npm run catalog:import -- "C:\Users\username\demos_2026\vlt"
 npm run catalog:videos -- "C:\Users\username\demos_2026\vlt"   # Vídeo demo de cada juego
 ```

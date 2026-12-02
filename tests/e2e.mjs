@@ -51,21 +51,10 @@ function apiClient(space) {
   };
 }
 const password = secretToken();
-const admin = apiClient("admin"),
-  reviewer = apiClient("admin");
+const admin = apiClient("admin");
 await admin("/auth/setup", "POST", {
   name: "Equipo Market Lotto",
   email: "browser@test.example",
-  password,
-});
-const reviewerInvite = await admin("/members/invite", "POST", {
-  name: "Revisora QA",
-  email: "reviewer@test.example",
-  role: "reviewer",
-});
-await reviewer("/auth/accept-invite", "POST", {
-  token: reviewerInvite.inviteToken,
-  name: "Revisora QA",
   password,
 });
 
@@ -135,7 +124,10 @@ try {
     );
     const src = await video.evaluate((v) => v.currentSrc);
     const partial = await fetch(src, { headers: { Range: "bytes=0-99" } });
-    if (partial.status !== 206 || partial.headers.get("content-type") !== "video/webm")
+    if (
+      partial.status !== 206 ||
+      partial.headers.get("content-type") !== "video/webm"
+    )
       throw new Error(`El vídeo demo no admite rangos: ${partial.status}`);
     await page.getByRole("button", { name: "Cerrar" }).first().click();
   }
@@ -222,30 +214,68 @@ try {
     starts_at: start,
     ends_at: end,
   });
-  await reviewer(`/contracts/${contract.id}/review`, "POST", {
-    status: "approved",
-    reason: "E2E",
-  });
-  await reviewer("/evidence", "POST", {
-    tenant_id: operatorId,
-    title: "Licencia",
-    reference: "LIC-E2E",
-    jurisdiction: "Colombia",
-    expires_at: end,
-    status: "approved",
-  });
-  for (const status of [
-    "review",
-    "approved",
-    "reserved",
-    "configured",
-    "active",
+
+  await signIn(page, "admin", "browser@test.example", "Entrar a la consola");
+  await expect(page.locator(".app-shell.portal-admin")).toBeVisible();
+  await page.goto(url("admin", "#/entitlements"));
+  await expect(
+    page.getByText(
+      "Necesitas un contrato aprobado y vigente para asignar juegos.",
+    ),
+  ).toBeVisible();
+  await page.getByRole("link", { name: "Ir a Contratos", exact: true }).click();
+  const contractRow = page.getByRole("row").filter({ hasText: "FA-E2E-001" });
+  await contractRow
+    .getByRole("button", { name: "Aprobar y activar", exact: true })
+    .click();
+  const activation = page.getByRole("dialog");
+  await activation
+    .getByLabel("Referencia de cumplimiento")
+    .fill("CUMPLIMIENTO-E2E");
+  await activation.getByLabel("Vencimiento de la evidencia").fill(end);
+  await activation
+    .getByLabel("Motivo de aprobación y activación")
+    .fill("Activación de prueba");
+  await activation
+    .getByRole("button", { name: "Aprobar y activar", exact: true })
+    .click();
+  await expect(
+    contractRow.getByText("Aprobado", { exact: true }),
+  ).toBeVisible();
+  expect(
+    db.get("SELECT status FROM operators WHERE id=?", [operatorId]).status,
+  ).toBe("active");
+  expect(
+    db.get("SELECT reference FROM evidence WHERE tenant_id=?", [operatorId])
+      .reference,
+  ).toBe("CUMPLIMIENTO-E2E");
+  for (const action of [
+    "contract.approved",
+    "evidence.recorded",
+    "operator.active",
   ])
-    await admin(`/operators/${operatorId}/status`, "PATCH", {
-      status,
-      reason: "E2E",
-    });
-  for (const game of ["dragon-jade", "templo-jaguar", "koi-dorado"])
+    expect(
+      db.get("SELECT id FROM audit WHERE tenant_id=? AND action=?", [
+        operatorId,
+        action,
+      ]),
+    ).toBeTruthy();
+  await page.goto(url("admin", "#/entitlements"));
+  await page
+    .getByRole("button", { name: "Conceder acceso", exact: true })
+    .click();
+  const grant = page.getByRole("dialog");
+  await grant
+    .getByLabel("Operadora y contrato vigente")
+    .selectOption(contract.id);
+  await grant.getByLabel("Juego publicado").selectOption("dragon-jade");
+  await grant
+    .getByRole("button", { name: "Guardar cambios", exact: true })
+    .click();
+  await expect(
+    page.getByRole("row").filter({ hasText: "Dragón de Jade" }),
+  ).toContainText("Fortuna Andina");
+  for (const game of ["templo-jaguar", "koi-dorado"])
     await admin("/entitlements", "POST", {
       tenant_id: operatorId,
       contract_id: contract.id,
@@ -255,8 +285,6 @@ try {
     });
 
   /* ---------- The admin console, in the same browser, is its own session ---------- */
-  await signIn(page, "admin", "browser@test.example", "Entrar a la consola");
-  await expect(page.locator(".app-shell.portal-admin")).toBeVisible();
   await page
     .locator("nav")
     .getByRole("button", { name: "Operadoras", exact: true })

@@ -56,8 +56,8 @@ const date = (value, label) => {
   return value;
 };
 const password = (value) => {
-  if (typeof value !== "string" || value.length < 12 || value.length > 128)
-    fail(400, "La contraseña debe tener entre 12 y 128 caracteres.");
+  if (typeof value !== "string" || value.length < 8 || value.length > 128)
+    fail(400, "La contraseña debe tener entre 8 y 128 caracteres.");
   return value;
 };
 const choose = (value, options, label) => {
@@ -343,8 +343,13 @@ export async function createApp({
         const range = /^bytes=(\d*)-(\d*)$/.exec(req.headers.range || "");
         if (range && path.extname(file) === ".webm") {
           const size = content.length;
-          const start = range[1] ? Number(range[1]) : Math.max(0, size - Number(range[2]));
-          const end = range[1] && range[2] ? Math.min(Number(range[2]), size - 1) : size - 1;
+          const start = range[1]
+            ? Number(range[1])
+            : Math.max(0, size - Number(range[2]));
+          const end =
+            range[1] && range[2]
+              ? Math.min(Number(range[2]), size - 1)
+              : size - 1;
           if (start >= size || start > end) {
             res.writeHead(416, { "Content-Range": `bytes */${size}` });
             return res.end();
@@ -354,9 +359,12 @@ export async function createApp({
             "Content-Range": `bytes ${start}-${end}/${size}`,
             "Content-Length": end - start + 1,
           });
-          return res.end(method === "HEAD" ? undefined : content.subarray(start, end + 1));
+          return res.end(
+            method === "HEAD" ? undefined : content.subarray(start, end + 1),
+          );
         }
-        if (path.extname(file) === ".webm") res.setHeader("Accept-Ranges", "bytes");
+        if (path.extname(file) === ".webm")
+          res.setHeader("Accept-Ranges", "bytes");
         res.end(method === "HEAD" ? undefined : content);
         return;
       }
@@ -1014,6 +1022,104 @@ export async function createApp({
         });
         return json(200, { ok: true });
       }
+      const operatorActivateMatch = route.match(
+        /^\/api\/v1\/operators\/([^/]+)\/activate$/,
+      );
+      if (method === "POST" && operatorActivateMatch) {
+        only("admin");
+        globalOnly(user);
+        authorize(user, "operator.write");
+        authorize(user, "contract.approve");
+        authorize(user, "evidence.write");
+        const a = tenantScope(user, operatorActivateMatch[1]);
+        if (a.status === "closed")
+          fail(409, "La operadora está cerrada y no se puede activar.");
+        const contract = getContract(text(body.contract_id, "Contrato"));
+        if (!contract || contract.tenant_id !== a.id)
+          fail(400, "El contrato debe pertenecer a la operadora.");
+        const day = today();
+        if (
+          !["approved", "draft"].includes(contract.status) ||
+          contract.starts_at > day ||
+          contract.ends_at < day
+        )
+          fail(
+            409,
+            "Elige un contrato en borrador o aprobado cuyas fechas incluyan hoy.",
+          );
+        if (a.status === "active" && contract.status === "approved")
+          return json(200, { ok: true });
+        const reason = text(
+          body.reason,
+          "Motivo de aprobación y activación",
+          500,
+        );
+        const evidence = db.get(
+          "SELECT id FROM evidence WHERE tenant_id=? AND status='approved' AND expires_at>=?",
+          [a.id, day],
+        );
+        const newEvidence = evidence
+          ? null
+          : {
+              reference: text(
+                body.evidence_reference,
+                "Referencia de cumplimiento",
+                500,
+              ),
+              expiry: date(
+                body.evidence_expires_at,
+                "Vencimiento de la evidencia",
+              ),
+            };
+        if (newEvidence && newEvidence.expiry < day)
+          fail(400, "La evidencia de cumplimiento debe estar vigente.");
+        db.transaction(() => {
+          if (contract.status === "draft") {
+            db.run(
+              "UPDATE contracts SET status='approved',reviewer_id=? WHERE id=?",
+              [user.id, contract.id],
+            );
+            audit(
+              user,
+              "contract.approved",
+              "contract",
+              contract.id,
+              a.id,
+              reason,
+            );
+          }
+          if (newEvidence) {
+            const evidenceId = uid();
+            db.run("INSERT INTO evidence VALUES (?,?,?,?,?,?,?,?,?)", [
+              evidenceId,
+              a.id,
+              "Evidencia de cumplimiento",
+              newEvidence.reference,
+              a.jurisdiction,
+              newEvidence.expiry,
+              "approved",
+              user.id,
+              now(),
+            ]);
+            audit(
+              user,
+              "evidence.recorded",
+              "evidence",
+              evidenceId,
+              a.id,
+              newEvidence.reference,
+            );
+          }
+          if (a.status !== "active") {
+            db.run(
+              "UPDATE operators SET status='active',updated_at=? WHERE id=?",
+              [now(), a.id],
+            );
+            audit(user, "operator.active", "operator", a.id, a.id, reason);
+          }
+        });
+        return json(200, { ok: true, contract: contract.reference });
+      }
       const gameMatch = route.match(/^\/api\/v1\/games\/([^/]+)\/versions$/);
       if (method === "POST" && gameMatch) {
         only("admin");
@@ -1171,7 +1277,8 @@ export async function createApp({
         const c = getContract(contractMatch[1]);
         if (!c) fail(404, "Contrato no encontrado.");
         if (c.status !== "draft") fail(409, "Este contrato ya fue revisado.");
-        if (c.author_id === user.id)
+        // Reviewers keep four eyes; the platform owner may approve their own drafts.
+        if (c.author_id === user.id && user.role !== "platform_admin")
           fail(403, "El autor no puede aprobar su propio contrato.");
         const status = choose(
           body.status,
@@ -1200,20 +1307,23 @@ export async function createApp({
         only("admin");
         globalOnly(user);
         authorize(user, "entitlement.write");
-        const a = tenantScope(user, body.tenant_id),
-          c = getContract(body.contract_id),
+        const c = getContract(text(body.contract_id, "Contrato")),
+          a = tenantScope(user, body.tenant_id ?? c?.tenant_id),
           game = db.get("SELECT * FROM games WHERE id=?", [body.game_id]);
         if (!c || c.tenant_id !== a.id)
           fail(400, "El contrato debe pertenecer a la operadora.");
         if (!currentContract(c))
-          fail(409, "El contrato no está aprobado o no está vigente.");
+          fail(
+            409,
+            "Selecciona un contrato aprobado y vigente. Puedes aprobarlo desde Contratos.",
+          );
         if (!game || game.status !== "published")
           fail(
             409,
             "El juego debe tener una versión publicada y derechos revisados.",
           );
         const start = date(body.valid_from, "Inicio"),
-          end = date(body.valid_to, "Fin");
+          end = date(body.valid_to || c.ends_at, "Fin");
         if (start > end || start < c.starts_at || end > c.ends_at)
           fail(400, "La vigencia debe estar dentro del contrato.");
         const id = uid();

@@ -1,4 +1,6 @@
 import { formatDate, label } from "@/format";
+import { assignableContracts, contractIncludesToday } from "@/actions";
+import { consolePaths } from "@/routes";
 import { useState } from "react";
 import {
   Plus,
@@ -84,6 +86,14 @@ export function Management({
     [ticketId, setTicketId] = useState("");
   const can = (p: string) => data.user.permissions.includes(p),
     global = data.user.global && !data.tenant;
+  const mayGrant = global && can("entitlement.write");
+  const grantsNeedContract =
+    tab === "entitlements" && mayGrant && !assignableContracts(data).length;
+  const canActivate =
+    global &&
+    can("operator.write") &&
+    can("contract.approve") &&
+    can("evidence.write");
   const agencyName = (id: string | null) =>
     data.operators.find((a) => a.id === id)?.name ||
     (data.space === "admin" ? "Proveedor global" : "Plataforma");
@@ -182,6 +192,7 @@ export function Management({
             </button>
           )}
           {action &&
+            !grantsNeedContract &&
             can(action.permission) &&
             (![
               "operators",
@@ -514,53 +525,87 @@ export function Management({
           columns={["Contrato", "Operadora", "Vigencia", "Estado", "Revisión"]}
           rows={data.contracts
             .filter((c) => match(c.reference, agencyName(c.tenant_id)))
-            .map((c) => (
-              <tr key={c.id}>
-                <td>
-                  <span className="table-identity">
-                    <span className="document-icon">
-                      <FileText size={18} />
+            .map((c) => {
+              const operator = data.operators.find((a) => a.id === c.tenant_id);
+              const activationAvailable =
+                canActivate &&
+                operator &&
+                !["active", "closed"].includes(operator.status) &&
+                ["draft", "approved"].includes(c.status) &&
+                contractIncludesToday(c);
+              return (
+                <tr key={c.id}>
+                  <td>
+                    <span className="table-identity">
+                      <span className="document-icon">
+                        <FileText size={18} />
+                      </span>
+                      <span>
+                        <strong>{c.reference}</strong>
+                        <small title={c.notes}>
+                          {c.notes.slice(0, 50) ||
+                            "Acuerdo de distribución B2B"}
+                        </small>
+                      </span>
                     </span>
-                    <span>
-                      <strong>{c.reference}</strong>
-                      <small title={c.notes}>
-                        {c.notes.slice(0, 50) || "Acuerdo de distribución B2B"}
-                      </small>
+                  </td>
+                  <td>{agencyName(c.tenant_id)}</td>
+                  <td>
+                    <span className="stack">
+                      <strong>{formatDate(c.starts_at)}</strong>
+                      <small>hasta {formatDate(c.ends_at)}</small>
                     </span>
-                  </span>
-                </td>
-                <td>{agencyName(c.tenant_id)}</td>
-                <td>
-                  <span className="stack">
-                    <strong>{formatDate(c.starts_at)}</strong>
-                    <small>hasta {formatDate(c.ends_at)}</small>
-                  </span>
-                </td>
-                <td>
-                  <Badge value={c.status} />
-                </td>
-                <td>
-                  {can("contract.approve") && c.status === "draft" ? (
-                    <button
-                      className="button secondary small"
-                      onClick={() => onAction("review-contract", c.id)}
-                    >
-                      Revisar contrato
-                    </button>
-                  ) : (
-                    <span className="muted">
-                      {c.status === "draft"
-                        ? "Revisor independiente"
-                        : "Revisión registrada"}
-                    </span>
-                  )}
-                </td>
-              </tr>
-            ))}
+                  </td>
+                  <td>
+                    <Badge value={c.status} />
+                  </td>
+                  <td>
+                    {activationAvailable ? (
+                      <button
+                        className="button secondary small"
+                        onClick={() => onAction("approve-and-activate", c.id)}
+                      >
+                        {c.status === "draft"
+                          ? "Aprobar y activar"
+                          : "Activar operadora"}
+                      </button>
+                    ) : global &&
+                      can("contract.approve") &&
+                      c.status === "draft" ? (
+                      <button
+                        className="button secondary small"
+                        onClick={() => onAction("review-contract", c.id)}
+                      >
+                        Revisar contrato
+                      </button>
+                    ) : (
+                      <span className="muted">
+                        {c.status === "draft"
+                          ? "Revisor independiente"
+                          : "Revisión registrada"}
+                      </span>
+                    )}
+                  </td>
+                </tr>
+              );
+            })}
         />
       )}
       {tab === "entitlements" && (
         <>
+          {mayGrant && (
+            <div className="info-strip">
+              <FileText size={18} aria-hidden="true" />
+              <p>
+                {grantsNeedContract
+                  ? "Necesitas un contrato aprobado y vigente para asignar juegos."
+                  : "Si el contrato de una operadora está en borrador, puedes aprobarlo desde Contratos."}{" "}
+                <a className="text-button" href={consolePaths.app("contracts")}>
+                  Ir a Contratos
+                </a>
+              </p>
+            </div>
+          )}
           <Table
             columns={[
               "Juego",

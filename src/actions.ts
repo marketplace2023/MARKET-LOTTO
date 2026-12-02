@@ -1,5 +1,5 @@
-import { label } from "./format";
-import type { Workspace } from "./types";
+import { formatDate, label } from "./format";
+import type { Contract, Workspace } from "./types";
 import { type Field } from "./components/platform/ui";
 export interface FormSpec {
   title: string;
@@ -10,6 +10,19 @@ export interface FormSpec {
   submit?: string;
   fixed?: Record<string, string | null>;
 }
+
+export function contractIncludesToday(contract: Contract) {
+  const today = new Date().toISOString().slice(0, 10);
+  return contract.starts_at <= today && today <= contract.ends_at;
+}
+
+export function assignableContracts(data: Workspace) {
+  return data.contracts.filter(
+    (contract) =>
+      contract.status === "approved" && contractIncludesToday(contract),
+  );
+}
+
 export function formFor(
   data: Workspace,
   name: string,
@@ -120,7 +133,7 @@ export function formFor(
     return {
       title: "Nuevo contrato B2B",
       subtitle:
-        "Se guardará como borrador para revisión por otra persona autorizada.",
+        "Se guardará como borrador hasta que registres su aprobación desde Contratos.",
       route: "/contracts",
       fields: [
         agencyField,
@@ -138,6 +151,54 @@ export function formFor(
         },
       ],
     };
+  if (name === "approve-and-activate") {
+    const contract = data.contracts.find((item) => item.id === id);
+    const operator = data.operators.find(
+      (item) => item.id === contract?.tenant_id,
+    );
+    if (!contract || !operator || !contractIncludesToday(contract)) return;
+    const today = new Date().toISOString().slice(0, 10);
+    const hasEvidence = data.evidence.some(
+      (item) =>
+        item.tenant_id === operator.id &&
+        item.status === "approved" &&
+        item.expires_at >= today,
+    );
+    const draft = contract.status === "draft";
+    return {
+      title: draft ? "Aprobar y activar" : "Activar operadora",
+      subtitle: draft
+        ? `Aprueba el contrato ${contract.reference} y activa a ${operator.name} para que pueda recibir juegos.`
+        : `Activa a ${operator.name} con el contrato ${contract.reference}.`,
+      route: `/operators/${operator.id}/activate`,
+      submit: draft ? "Aprobar y activar" : "Activar operadora",
+      fixed: { contract_id: contract.id },
+      fields: [
+        ...(!hasEvidence
+          ? [
+              {
+                name: "evidence_reference",
+                label: "Referencia de cumplimiento",
+                hint: "Indica la referencia del documento que revisaste.",
+              },
+              {
+                name: "evidence_expires_at",
+                label: "Vencimiento de la evidencia",
+                type: "date",
+                min: today,
+              },
+            ]
+          : []),
+        {
+          name: "reason",
+          label: draft
+            ? "Motivo de aprobación y activación"
+            : "Motivo de activación",
+          type: "textarea",
+        },
+      ],
+    };
+  }
   if (name === "review-contract")
     return {
       title: "Revisión contractual",
@@ -162,11 +223,17 @@ export function formFor(
   if (name === "new-entitlement")
     return {
       title: "Conceder acceso al catálogo",
-      subtitle:
-        "El juego debe estar publicado y las fechas deben quedar dentro de un contrato aprobado.",
+      subtitle: "El contrato determina qué operadora recibe el juego.",
       route: "/entitlements",
       fields: [
-        agencyField,
+        {
+          name: "contract_id",
+          label: "Operadora y contrato vigente",
+          options: assignableContracts(data).map((c) => ({
+            value: c.id,
+            label: `${data.operators.find((a) => a.id === c.tenant_id)?.name || c.reference} · ${c.reference} · hasta ${formatDate(c.ends_at)}`,
+          })),
+        },
         {
           name: "game_id",
           label: "Juego publicado",
@@ -175,21 +242,18 @@ export function formFor(
             .map((g) => ({ value: g.id, label: g.title })),
         },
         {
-          name: "contract_id",
-          label: "Contrato vigente",
-          options: contractOptions.filter(
-            (c) =>
-              data.contracts.find((x) => x.id === c.value)?.status ===
-              "approved",
-          ),
-        },
-        {
           name: "valid_from",
           label: "Acceso desde",
           type: "date",
           value: new Date().toISOString().slice(0, 10),
         },
-        { name: "valid_to", label: "Acceso hasta", type: "date" },
+        {
+          name: "valid_to",
+          label: "Acceso hasta",
+          type: "date",
+          required: false,
+          hint: "Si lo dejas vacío, el acceso vence con el contrato.",
+        },
       ],
     };
   if (name === "revoke-entitlement")

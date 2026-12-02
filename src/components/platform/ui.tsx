@@ -161,7 +161,7 @@ export function Fields({ fields }: { fields: Field[] }) {
               defaultValue={f.value}
               required={f.required !== false}
               min={f.min}
-              minLength={f.type === "password" ? 12 : undefined}
+              minLength={f.type === "password" ? 8 : undefined}
               maxLength={f.type === "password" ? 128 : 500}
               step={f.type === "number" ? "0.01" : undefined}
             />

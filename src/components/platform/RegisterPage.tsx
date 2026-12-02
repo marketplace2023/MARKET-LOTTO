@@ -258,7 +258,7 @@ export function RegisterPage({
                   </Input>
                   <Input
                     label="Crea una contraseña"
-                    hint="Mínimo 12 caracteres."
+                    hint="Mínimo 8 caracteres."
                   >
                     {({ id, describedBy }) => (
                       <input
@@ -268,7 +268,7 @@ export function RegisterPage({
                         autoComplete="new-password"
                         aria-describedby={describedBy}
                         required
-                        minLength={12}
+                        minLength={8}
                         maxLength={128}
                         value={pass}
                         onChange={(e) => setPass(e.target.value)}
@@ -298,7 +298,7 @@ export function RegisterPage({
                         aria-describedby={describedBy}
                         aria-invalid={mismatch || undefined}
                         required
-                        minLength={12}
+                        minLength={8}
                         maxLength={128}
                         value={confirm}
                         onChange={(e) => setConfirm(e.target.value)}

@@ -603,7 +603,7 @@ export function ConsoleApp({ space }: { space: PrivateSpace }) {
       <aside className={`sidebar ${menu ? "open" : ""}`}>
         <a className="brand" href={spaceLink("public")}>
           <span className="brand-mark">
-            {portal === "admin" ? <ShieldHalf /> : <Spade />}
+            <Spade />
           </span>
           <span>
             market<span className="brand-light">lotto</span>
