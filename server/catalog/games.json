@@ -1,0 +1,2942 @@
+[
+  {
+    "id": "fortunazoo",
+    "title": "FortunaZoo",
+    "category": "Animales",
+    "engine": "roulette",
+    "tag": "40 animales · Ruleta de la selva",
+    "description": "Elige tus animales, coloca tus fichas y deja que la selva revele tu fortuna.",
+    "image": "/catalog/fortunazoo.png",
+    "accent": "#e3bc70",
+    "background": "#0c261c",
+    "symbols": {},
+    "cover": [],
+    "cols": 5,
+    "rows": 3,
+    "rtp": 96,
+    "rtpSource": "exact",
+    "checksum": "98c58bc08016c97134c5a5f1d0456b6d7640ac3d7870300645db5e85a567ba71",
+    "ownership": "first_party"
+  },
+  {
+    "id": "ruleta-eclipse",
+    "title": "Ruleta del Eclipse",
+    "category": "Ruleta",
+    "engine": "roulette",
+    "tag": "Europea · Plenos hasta ×500",
+    "description": "Tres números reciben un multiplicador en cada giro. Si aciertas uno al pleno, paga hasta ×500.",
+    "image": "/catalog/ruleta-eclipse.webp",
+    "accent": "#efbd67",
+    "background": "#071d23",
+    "symbols": {},
+    "cover": [
+      "🌘"
+    ],
+    "cols": 5,
+    "rows": 3,
+    "rtp": 97.2972972972973,
+    "rtpSource": "exact",
+    "checksum": "73c2f7a1c655d20a7bd2dd282e1c230c813040d6230b686c090b5334029a0cd3",
+    "ownership": "first_party"
+  },
+  {
+    "id": "hipodromo-royale",
+    "title": "Hipódromo Royale",
+    "category": "Virtuales",
+    "engine": "race",
+    "tag": "8 caballos · Ganador, Place y Show",
+    "description": "Elige tu caballo. Estudia la pista, compara sus cualidades y vive tu propia carrera.",
+    "image": "/catalog/hipodromo-royale.png",
+    "accent": "#d7b77b",
+    "background": "#101f1b",
+    "symbols": {
+      "H1": {
+        "g": "",
+        "n": "Carrera",
+        "t": "high"
+      }
+    },
+    "cover": [],
+    "cols": 5,
+    "rows": 3,
+    "rtp": 96,
+    "rtpSource": "model",
+    "checksum": "a7f7a502a68464962994ebed222fad4ed78501ba521c6ea863486b9bdcae09fc",
+    "ownership": "first_party"
+  },
+  {
+    "id": "koi-dorado",
+    "title": "Koi Dorado",
+    "category": "Slots",
+    "engine": "lines",
+    "tag": "5×3 · Respin",
+    "description": "El koi bloquea los símbolos y vuelve a girar hasta llenar la pantalla. Pantalla llena = x10.",
+    "image": "/catalog/koi-dorado.webp",
+    "accent": "#ffcf3f",
+    "background": "#5b0712",
+    "symbols": {
+      "W": {
+        "g": "🎏",
+        "n": "Koi (comodín)",
+        "t": "wild"
+      },
+      "H1": {
+        "g": "🧧",
+        "n": "Sobre rojo",
+        "t": "high"
+      },
+      "H2": {
+        "g": "🏮",
+        "n": "Farol",
+        "t": "high"
+      },
+      "H3": {
+        "g": "💰",
+        "n": "Bolsa de oro",
+        "t": "high"
+      },
+      "L1": {
+        "g": "🍊",
+        "n": "Mandarina",
+        "t": "low"
+      },
+      "L2": {
+        "g": "🎋",
+        "n": "Bambú",
+        "t": "low"
+      },
+      "L3": {
+        "g": "🍥",
+        "n": "Pastelito",
+        "t": "low"
+      },
+      "X": {
+        "g": "",
+        "n": "Vacío",
+        "t": "blank"
+      }
+    },
+    "cover": [],
+    "cols": 5,
+    "rows": 3,
+    "rtp": 97.26687072003091,
+    "rtpSource": "par",
+    "checksum": "d3c164e60d9fb18addac35f45ee525128c5ea799ba2363cdda927c662bac23ec",
+    "ownership": "first_party"
+  },
+  {
+    "id": "panda-zen",
+    "title": "Panda Zen",
+    "category": "Slots",
+    "engine": "lines",
+    "tag": "5×3 · Respin",
+    "description": "El panda medita y los símbolos se quedan quietos. Respins hasta que no caiga nada nuevo.",
+    "image": "/catalog/panda-zen.png",
+    "accent": "#ffd76a",
+    "background": "#08311f",
+    "symbols": {
+      "W": {
+        "g": "🐼",
+        "n": "Panda (comodín)",
+        "t": "wild"
+      },
+      "H1": {
+        "g": "💎",
+        "n": "Jade",
+        "t": "high"
+      },
+      "H2": {
+        "g": "🎍",
+        "n": "Pino de la suerte",
+        "t": "high"
+      },
+      "H3": {
+        "g": "🥟",
+        "n": "Dumpling",
+        "t": "high"
+      },
+      "L1": {
+        "g": "🍵",
+        "n": "Té",
+        "t": "low"
+      },
+      "L2": {
+        "g": "🎐",
+        "n": "Campanilla",
+        "t": "low"
+      },
+      "L3": {
+        "g": "🍡",
+        "n": "Dango",
+        "t": "low"
+      },
+      "X": {
+        "g": "",
+        "n": "Vacío",
+        "t": "blank"
+      }
+    },
+    "cover": [],
+    "cols": 5,
+    "rows": 3,
+    "rtp": 95.30938192025327,
+    "rtpSource": "par",
+    "checksum": "9eb2ad4326423afbe51ff77aa6a86208752ed3b614f17a4755c78b43762d30da",
+    "ownership": "first_party"
+  },
+  {
+    "id": "frutas-neon",
+    "title": "Frutas Neón",
+    "category": "Slots",
+    "engine": "lines",
+    "tag": "4×3 · Rodillos salvajes",
+    "description": "Clásico de frutas con luces de neón: de repente uno, dos o tres rodillos se vuelven comodín.",
+    "image": "/catalog/frutas-neon.png",
+    "accent": "#3ff5ff",
+    "background": "#1a0533",
+    "symbols": {
+      "W": {
+        "g": "🌟",
+        "n": "Estrella (comodín)",
+        "t": "wild"
+      },
+      "H1": {
+        "g": "💎",
+        "n": "Diamante",
+        "t": "high"
+      },
+      "H2": {
+        "g": "🔔",
+        "n": "Campana",
+        "t": "high"
+      },
+      "H3": {
+        "g": "🍉",
+        "n": "Sandía",
+        "t": "high"
+      },
+      "L1": {
+        "g": "🍇",
+        "n": "Uvas",
+        "t": "low"
+      },
+      "L2": {
+        "g": "🍋",
+        "n": "Limón",
+        "t": "low"
+      },
+      "L3": {
+        "g": "🍒",
+        "n": "Cerezas",
+        "t": "low"
+      }
+    },
+    "cover": [],
+    "cols": 4,
+    "rows": 3,
+    "rtp": 96.4185936002889,
+    "rtpSource": "par",
+    "checksum": "8cc4f2c6bab1aec8272c03cfe2b5546d83a6f624abd1075a64f123cccdee2c4d",
+    "ownership": "first_party"
+  },
+  {
+    "id": "dragon-jade",
+    "title": "Dragón de Jade",
+    "category": "Slots",
+    "engine": "ways",
+    "tag": "5×4 · 1.024 ways · Cascadas",
+    "description": "Cada cascada sube el multiplicador x1→x5. En giros gratis la escalera arranca en x2 y llega a x10.",
+    "image": "/catalog/dragon-jade.png",
+    "accent": "#f4d06f",
+    "background": "#032a25",
+    "symbols": {
+      "W": {
+        "g": "🐉",
+        "n": "Dragón (comodín)",
+        "t": "wild"
+      },
+      "S": {
+        "g": "🏯",
+        "n": "Pagoda (scatter)",
+        "t": "scatter"
+      },
+      "H1": {
+        "g": "🐲",
+        "n": "Cabeza de dragón",
+        "t": "high"
+      },
+      "H2": {
+        "g": "🏺",
+        "n": "Jarrón",
+        "t": "high"
+      },
+      "H3": {
+        "g": "🎎",
+        "n": "Muñecos",
+        "t": "high"
+      },
+      "H4": {
+        "g": "🍶",
+        "n": "Sake",
+        "t": "high"
+      },
+      "L1": {
+        "g": "🎴",
+        "n": "Carta floral",
+        "t": "low"
+      },
+      "L2": {
+        "g": "🧧",
+        "n": "Sobre",
+        "t": "low"
+      },
+      "L3": {
+        "g": "🥢",
+        "n": "Palillos",
+        "t": "low"
+      },
+      "L4": {
+        "g": "🍙",
+        "n": "Onigiri",
+        "t": "low"
+      }
+    },
+    "cover": [],
+    "cols": 5,
+    "rows": 4,
+    "rtp": 96.69504440892113,
+    "rtpSource": "par",
+    "checksum": "3d59b964079325e0827c3daf2bd450110af324aa78a74cbf8c7b87782dfa034c",
+    "ownership": "first_party"
+  },
+  {
+    "id": "templo-jaguar",
+    "title": "Templo del Jaguar",
+    "category": "Slots",
+    "engine": "ways",
+    "tag": "6×5 · 15.625 ways · Cascadas",
+    "description": "El multiplicador sube +1 en cada cascada hasta x10. En giros gratis sube de dos en dos hasta x20.",
+    "image": "/catalog/templo-jaguar.png",
+    "accent": "#4fe0a0",
+    "background": "#1f1405",
+    "symbols": {
+      "W": {
+        "g": "🐆",
+        "n": "Jaguar (comodín)",
+        "t": "wild"
+      },
+      "S": {
+        "g": "🌞",
+        "n": "Sol (scatter)",
+        "t": "scatter"
+      },
+      "H1": {
+        "g": "🗿",
+        "n": "Ídolo de piedra",
+        "t": "high"
+      },
+      "H2": {
+        "g": "👑",
+        "n": "Corona",
+        "t": "high"
+      },
+      "H3": {
+        "g": "🦜",
+        "n": "Guacamayo",
+        "t": "high"
+      },
+      "H4": {
+        "g": "🐍",
+        "n": "Serpiente",
+        "t": "high"
+      },
+      "L1": {
+        "g": "🌽",
+        "n": "Maíz",
+        "t": "low"
+      },
+      "L2": {
+        "g": "🌶️",
+        "n": "Chile",
+        "t": "low"
+      },
+      "L3": {
+        "g": "🍫",
+        "n": "Cacao",
+        "t": "low"
+      },
+      "L4": {
+        "g": "🥑",
+        "n": "Aguacate",
+        "t": "low"
+      }
+    },
+    "cover": [],
+    "cols": 6,
+    "rows": 5,
+    "rtp": 96.25867476464161,
+    "rtpSource": "par",
+    "checksum": "a263bae885be41324ff38aa35d8f689834c3d561a628886bebbdc19e2573f705",
+    "ownership": "first_party"
+  },
+  {
+    "id": "oceano-perlas",
+    "title": "Océano de Perlas",
+    "category": "Slots",
+    "engine": "ways",
+    "tag": "5×5 · 3.125 ways · Cascadas",
+    "description": "Multiplicador en serie de Fibonacci: x1 x1 x2 x3 x5 x8. En giros gratis llega a x34.",
+    "image": "/catalog/oceano-perlas.png",
+    "accent": "#7ff0ff",
+    "background": "#021b3a",
+    "symbols": {
+      "W": {
+        "g": "🧜",
+        "n": "Sirena (comodín)",
+        "t": "wild"
+      },
+      "S": {
+        "g": "🐚",
+        "n": "Concha (scatter)",
+        "t": "scatter"
+      },
+      "H1": {
+        "g": "🐙",
+        "n": "Pulpo",
+        "t": "high"
+      },
+      "H2": {
+        "g": "🐢",
+        "n": "Tortuga",
+        "t": "high"
+      },
+      "H3": {
+        "g": "🐬",
+        "n": "Delfín",
+        "t": "high"
+      },
+      "H4": {
+        "g": "🦀",
+        "n": "Cangrejo",
+        "t": "high"
+      },
+      "L1": {
+        "g": "🐠",
+        "n": "Pez tropical",
+        "t": "low"
+      },
+      "L2": {
+        "g": "🐡",
+        "n": "Pez globo",
+        "t": "low"
+      },
+      "L3": {
+        "g": "🦐",
+        "n": "Camarón",
+        "t": "low"
+      },
+      "L4": {
+        "g": "⚓",
+        "n": "Ancla",
+        "t": "low"
+      }
+    },
+    "cover": [],
+    "cols": 5,
+    "rows": 5,
+    "rtp": 96.4721737301686,
+    "rtpSource": "par",
+    "checksum": "5f6be9a367debf1b135e5693584c762e32a4be503a5b087d1dfe3c7ac026af8f",
+    "ownership": "first_party"
+  },
+  {
+    "id": "noche-catrinas",
+    "title": "Noche de Catrinas",
+    "category": "Slots",
+    "engine": "ways",
+    "tag": "6×4 · 4.096 ways · Cascadas",
+    "description": "El multiplicador se duplica en cada cascada: x1→x16. En giros gratis arranca en x2 y llega a x64.",
+    "image": "/catalog/noche-catrinas.png",
+    "accent": "#ffb02e",
+    "background": "#200524",
+    "symbols": {
+      "W": {
+        "g": "💀",
+        "n": "Calavera (comodín)",
+        "t": "wild"
+      },
+      "S": {
+        "g": "🕯️",
+        "n": "Vela (scatter)",
+        "t": "scatter"
+      },
+      "H1": {
+        "g": "🎸",
+        "n": "Guitarra",
+        "t": "high"
+      },
+      "H2": {
+        "g": "🌺",
+        "n": "Flor",
+        "t": "high"
+      },
+      "H3": {
+        "g": "🎺",
+        "n": "Trompeta",
+        "t": "high"
+      },
+      "H4": {
+        "g": "🌮",
+        "n": "Taco",
+        "t": "high"
+      },
+      "L1": {
+        "g": "🌵",
+        "n": "Nopal",
+        "t": "low"
+      },
+      "L2": {
+        "g": "🥁",
+        "n": "Tambor",
+        "t": "low"
+      },
+      "L3": {
+        "g": "🍬",
+        "n": "Dulce",
+        "t": "low"
+      },
+      "L4": {
+        "g": "🌼",
+        "n": "Cempasúchil",
+        "t": "low"
+      }
+    },
+    "cover": [],
+    "cols": 6,
+    "rows": 4,
+    "rtp": 96.12469758361347,
+    "rtpSource": "par",
+    "checksum": "8e6cc6539096bdcc305539ef52d65bcfa869f757a0a0b939be5fdeb2a2c46075",
+    "ownership": "first_party"
+  },
+  {
+    "id": "samurai-viento",
+    "title": "Samurái del Viento",
+    "category": "Slots",
+    "engine": "ways",
+    "tag": "5×3 · 243 ways · Cascadas",
+    "description": "Rápido y directo: cascadas x1 x2 x3; en giros gratis x3 x6 x9 x12.",
+    "image": "/catalog/samurai-viento.png",
+    "accent": "#ff5d73",
+    "background": "#140d1f",
+    "symbols": {
+      "W": {
+        "g": "⛩️",
+        "n": "Torii (comodín)",
+        "t": "wild"
+      },
+      "S": {
+        "g": "🌸",
+        "n": "Sakura (scatter)",
+        "t": "scatter"
+      },
+      "H1": {
+        "g": "🗡️",
+        "n": "Katana",
+        "t": "high"
+      },
+      "H2": {
+        "g": "🎎",
+        "n": "Daimio",
+        "t": "high"
+      },
+      "H3": {
+        "g": "🥋",
+        "n": "Kimono",
+        "t": "high"
+      },
+      "H4": {
+        "g": "🍣",
+        "n": "Sushi",
+        "t": "high"
+      },
+      "L1": {
+        "g": "🍙",
+        "n": "Arroz",
+        "t": "low"
+      },
+      "L2": {
+        "g": "🍥",
+        "n": "Narutomaki",
+        "t": "low"
+      },
+      "L3": {
+        "g": "🎐",
+        "n": "Fūrin",
+        "t": "low"
+      },
+      "L4": {
+        "g": "🍵",
+        "n": "Matcha",
+        "t": "low"
+      }
+    },
+    "cover": [],
+    "cols": 5,
+    "rows": 3,
+    "rtp": 96.61262263990209,
+    "rtpSource": "par",
+    "checksum": "5dc5c540491469193a77b7520e0dea949704347ad5d19dbbb00e4693657c4b5e",
+    "ownership": "first_party"
+  },
+  {
+    "id": "faraon-dorado",
+    "title": "Faraón Dorado",
+    "category": "Slots",
+    "engine": "anywhere",
+    "tag": "6×5 · Paga en cualquier lugar",
+    "description": "8 o más iguales en cualquier lugar pagan. Los soles multiplicadores (x2 a x100) se suman al final.",
+    "image": "/catalog/faraon-dorado.png",
+    "accent": "#5fd3ff",
+    "background": "#1d1203",
+    "symbols": {
+      "S": {
+        "g": "⚱️",
+        "n": "Urna (scatter)",
+        "t": "scatter"
+      },
+      "M": {
+        "g": "🔆",
+        "n": "Sol multiplicador",
+        "t": "mult"
+      },
+      "H1": {
+        "g": "👑",
+        "n": "Corona del faraón",
+        "t": "high"
+      },
+      "H2": {
+        "g": "🐫",
+        "n": "Camello",
+        "t": "high"
+      },
+      "H3": {
+        "g": "🐈",
+        "n": "Gato sagrado",
+        "t": "high"
+      },
+      "H4": {
+        "g": "🦂",
+        "n": "Escorpión",
+        "t": "high"
+      },
+      "L1": {
+        "g": "💎",
+        "n": "Gema blanca",
+        "t": "low"
+      },
+      "L2": {
+        "g": "🔶",
+        "n": "Gema ámbar",
+        "t": "low"
+      },
+      "L3": {
+        "g": "🔷",
+        "n": "Gema azul",
+        "t": "low"
+      },
+      "L4": {
+        "g": "💜",
+        "n": "Gema violeta",
+        "t": "low"
+      },
+      "L5": {
+        "g": "💚",
+        "n": "Gema verde",
+        "t": "low"
+      }
+    },
+    "cover": [],
+    "cols": 6,
+    "rows": 5,
+    "rtp": 96.4348910202611,
+    "rtpSource": "par",
+    "checksum": "e2df9e281019922fc3e952f397f0541767bde83f052486302cdab0290bfc81c0",
+    "ownership": "first_party"
+  },
+  {
+    "id": "fiesta-dulce",
+    "title": "Fiesta Dulce",
+    "category": "Slots",
+    "engine": "anywhere",
+    "tag": "6×5 · Paga en cualquier lugar",
+    "description": "Pastelería explosiva: caídas sin fin y, en giros gratis, bombones multiplicadores que se acumulan.",
+    "image": "/catalog/fiesta-dulce.png",
+    "accent": "#fff36b",
+    "background": "#3a0a2a",
+    "symbols": {
+      "S": {
+        "g": "🍭",
+        "n": "Piruleta (scatter)",
+        "t": "scatter"
+      },
+      "M": {
+        "g": "🎁",
+        "n": "Bombón multiplicador",
+        "t": "mult"
+      },
+      "H1": {
+        "g": "🎂",
+        "n": "Tarta",
+        "t": "high"
+      },
+      "H2": {
+        "g": "🍩",
+        "n": "Dona",
+        "t": "high"
+      },
+      "H3": {
+        "g": "🧁",
+        "n": "Cupcake",
+        "t": "high"
+      },
+      "H4": {
+        "g": "🍰",
+        "n": "Porción de pastel",
+        "t": "high"
+      },
+      "L1": {
+        "g": "🍫",
+        "n": "Chocolate",
+        "t": "low"
+      },
+      "L2": {
+        "g": "🍮",
+        "n": "Flan",
+        "t": "low"
+      },
+      "L3": {
+        "g": "🍪",
+        "n": "Galleta",
+        "t": "low"
+      },
+      "L4": {
+        "g": "🍬",
+        "n": "Caramelo",
+        "t": "low"
+      },
+      "L5": {
+        "g": "🍯",
+        "n": "Miel",
+        "t": "low"
+      }
+    },
+    "cover": [],
+    "cols": 6,
+    "rows": 5,
+    "rtp": 95.8041074398219,
+    "rtpSource": "par",
+    "checksum": "79a5ce424706d57d6c79ba2f613bbff292d88bc009842e2fecf277ff94a652e7",
+    "ownership": "first_party"
+  },
+  {
+    "id": "el-ultimo-atraco",
+    "title": "El Último Atraco",
+    "category": "Slots",
+    "engine": "lines",
+    "tag": "4×3 · Respin",
+    "description": "Los candados de la bóveda fijan los símbolos. Si llenas las doce casillas, el pago se multiplica por 8.",
+    "image": "/catalog/el-ultimo-atraco.webp",
+    "accent": "#f4cb78",
+    "background": "#101718",
+    "symbols": {
+      "W": {
+        "g": "💎",
+        "n": "Diamante (comodín)",
+        "t": "wild"
+      },
+      "H1": {
+        "g": "🗄️",
+        "n": "Caja fuerte",
+        "t": "high"
+      },
+      "H2": {
+        "g": "🗝️",
+        "n": "Llave de la bóveda",
+        "t": "high"
+      },
+      "H3": {
+        "g": "🟨",
+        "n": "Lingote de oro",
+        "t": "high"
+      },
+      "L1": {
+        "g": "🧤",
+        "n": "Guantes",
+        "t": "low"
+      },
+      "L2": {
+        "g": "🧳",
+        "n": "Maletín",
+        "t": "low"
+      },
+      "L3": {
+        "g": "🎩",
+        "n": "Sombrero de copa",
+        "t": "low"
+      },
+      "X": {
+        "g": "",
+        "n": "Vacío",
+        "t": "blank"
+      }
+    },
+    "cover": [
+      "🗄️",
+      "🗝️",
+      "🧤",
+      "🟨"
+    ],
+    "cols": 4,
+    "rows": 3,
+    "rtp": 96.35986800017928,
+    "rtpSource": "par",
+    "checksum": "67e843dfcbcdb323312f9e0428f10bec36703fdfc1e2998ed99f6384f291afd7",
+    "ownership": "first_party"
+  },
+  {
+    "id": "cafe-de-altura",
+    "title": "Café de Altura",
+    "category": "Slots",
+    "engine": "lines",
+    "tag": "4×3 · Respin",
+    "description": "Las piezas de la cosecha se quedan en el cajón entre giros. Si llenas las doce casillas, el pago se multiplica por 4.",
+    "image": "/catalog/cafe-de-altura.webp",
+    "accent": "#f4c880",
+    "background": "#243323",
+    "symbols": {
+      "W": {
+        "g": "🧺",
+        "n": "Canasta (comodín)",
+        "t": "wild"
+      },
+      "H1": {
+        "g": "☕",
+        "n": "Taza de café",
+        "t": "high"
+      },
+      "H2": {
+        "g": "⚙️",
+        "n": "Molinillo de mano",
+        "t": "high"
+      },
+      "H3": {
+        "g": "💰",
+        "n": "Saco de café",
+        "t": "high"
+      },
+      "L1": {
+        "g": "🍒",
+        "n": "Cerezas de café",
+        "t": "low"
+      },
+      "L2": {
+        "g": "🫘",
+        "n": "Granos tostados",
+        "t": "low"
+      },
+      "L3": {
+        "g": "🌿",
+        "n": "Rama de cafeto",
+        "t": "low"
+      },
+      "X": {
+        "g": "",
+        "n": "Vacío",
+        "t": "blank"
+      }
+    },
+    "cover": [
+      "🍒",
+      "💰",
+      "⚙️",
+      "☕"
+    ],
+    "cols": 4,
+    "rows": 3,
+    "rtp": 95.78382643959989,
+    "rtpSource": "par",
+    "checksum": "06cb02258763e1d8f065853a27aff2cacdf93b76807a6366f7edb4bda55095a0",
+    "ownership": "first_party"
+  },
+  {
+    "id": "gasolinera-66",
+    "title": "Gasolinera 66",
+    "category": "Slots",
+    "engine": "lines",
+    "tag": "4×3 · Rodillos comodín",
+    "description": "El letrero de la estación se enciende y convierte uno, dos o tres rodillos enteros en comodines.",
+    "image": "/catalog/gasolinera-66.webp",
+    "accent": "#70f0d9",
+    "background": "#1b202b",
+    "symbols": {
+      "W": {
+        "g": "🚥",
+        "n": "Letrero luminoso (comodín)",
+        "t": "wild"
+      },
+      "H1": {
+        "g": "🏎️",
+        "n": "Descapotable",
+        "t": "high"
+      },
+      "H2": {
+        "g": "⛽",
+        "n": "Surtidor",
+        "t": "high"
+      },
+      "H3": {
+        "g": "🛞",
+        "n": "Neumático",
+        "t": "high"
+      },
+      "L1": {
+        "g": "🔑",
+        "n": "Llaves del auto",
+        "t": "low"
+      },
+      "L2": {
+        "g": "🛢️",
+        "n": "Bidón de aceite",
+        "t": "low"
+      },
+      "L3": {
+        "g": "🗺️",
+        "n": "Mapa de carretera",
+        "t": "low"
+      }
+    },
+    "cover": [
+      "⛽",
+      "🔑",
+      "🛞",
+      "🏎️"
+    ],
+    "cols": 4,
+    "rows": 3,
+    "rtp": 95.9671809529912,
+    "rtpSource": "par",
+    "checksum": "0a91bb24006bcd45c4d36c6708855c94be004bb1397a1ea76e5f0bd7fa9d2a2f",
+    "ownership": "first_party"
+  },
+  {
+    "id": "jukebox-de-medianoche",
+    "title": "Jukebox de Medianoche",
+    "category": "Slots",
+    "engine": "lines",
+    "tag": "4×3 · Rodillos comodín",
+    "description": "La rocola marca el compás y convierte hasta tres rodillos enteros en comodines.",
+    "image": "/catalog/jukebox-de-medianoche.webp",
+    "accent": "#ff84c6",
+    "background": "#180d29",
+    "symbols": {
+      "W": {
+        "g": "🎶",
+        "n": "Notas musicales (comodín)",
+        "t": "wild"
+      },
+      "H1": {
+        "g": "💿",
+        "n": "Disco de vinilo",
+        "t": "high"
+      },
+      "H2": {
+        "g": "🎙️",
+        "n": "Micrófono",
+        "t": "high"
+      },
+      "H3": {
+        "g": "🔊",
+        "n": "Amplificador",
+        "t": "high"
+      },
+      "L1": {
+        "g": "🪙",
+        "n": "Moneda",
+        "t": "low"
+      },
+      "L2": {
+        "g": "🎷",
+        "n": "Saxofón",
+        "t": "low"
+      },
+      "L3": {
+        "g": "👞",
+        "n": "Zapato de baile",
+        "t": "low"
+      }
+    },
+    "cover": [
+      "💿",
+      "🎙️",
+      "🪙",
+      "🔊"
+    ],
+    "cols": 4,
+    "rows": 3,
+    "rtp": 95.99783839932918,
+    "rtpSource": "par",
+    "checksum": "13e96bc79a91e7c38aeb1ddee70f516fab34a28adb3544082014f4455d5700c5",
+    "ownership": "first_party"
+  },
+  {
+    "id": "forja-de-titanio",
+    "title": "Forja de Titanio",
+    "category": "Slots",
+    "engine": "lines",
+    "tag": "4×3 · Respin",
+    "description": "La prensa estampa y fija las piezas al volver a girar. Una pantalla llena multiplica el pago por 6.",
+    "image": "/catalog/forja-de-titanio.webp",
+    "accent": "#ffab61",
+    "background": "#1e2227",
+    "symbols": {
+      "W": {
+        "g": "🔥",
+        "n": "Horno (comodín)",
+        "t": "wild"
+      },
+      "H1": {
+        "g": "⚒️",
+        "n": "Yunque",
+        "t": "high"
+      },
+      "H2": {
+        "g": "🔨",
+        "n": "Martillo",
+        "t": "high"
+      },
+      "H3": {
+        "g": "🟫",
+        "n": "Lingote de titanio",
+        "t": "high"
+      },
+      "L1": {
+        "g": "🗜️",
+        "n": "Tenazas",
+        "t": "low"
+      },
+      "L2": {
+        "g": "🥽",
+        "n": "Gafas de protección",
+        "t": "low"
+      },
+      "L3": {
+        "g": "⛓️",
+        "n": "Cadena",
+        "t": "low"
+      },
+      "X": {
+        "g": "",
+        "n": "Vacío",
+        "t": "blank"
+      }
+    },
+    "cover": [
+      "⚒️",
+      "🔨",
+      "🟫",
+      "🗜️"
+    ],
+    "cols": 4,
+    "rows": 3,
+    "rtp": 95.8977927560419,
+    "rtpSource": "par",
+    "checksum": "aaf15cb98d4900eb9a4391785cf292520d4103742d73d1112e831f21f1c8d0dc",
+    "ownership": "first_party"
+  },
+  {
+    "id": "relojeria-secreta",
+    "title": "Relojería Secreta",
+    "category": "Slots",
+    "engine": "lines",
+    "tag": "4×3 · Respin",
+    "description": "Las ruedas dentadas encajan y fijan las piezas. Hay hasta cuatro respins y la pantalla llena multiplica el pago por 5.",
+    "image": "/catalog/relojeria-secreta.webp",
+    "accent": "#edc16c",
+    "background": "#18202a",
+    "symbols": {
+      "W": {
+        "g": "🤖",
+        "n": "Autómata (comodín)",
+        "t": "wild"
+      },
+      "H1": {
+        "g": "⏱️",
+        "n": "Reloj de bolsillo",
+        "t": "high"
+      },
+      "H2": {
+        "g": "🕰️",
+        "n": "Reloj de péndulo",
+        "t": "high"
+      },
+      "H3": {
+        "g": "🗝️",
+        "n": "Llave de cuerda",
+        "t": "high"
+      },
+      "L1": {
+        "g": "⚙️",
+        "n": "Engranaje",
+        "t": "low"
+      },
+      "L2": {
+        "g": "🪛",
+        "n": "Destornillador de precisión",
+        "t": "low"
+      },
+      "L3": {
+        "g": "🔩",
+        "n": "Tornillo",
+        "t": "low"
+      },
+      "X": {
+        "g": "",
+        "n": "Vacío",
+        "t": "blank"
+      }
+    },
+    "cover": [
+      "⚙️",
+      "⏱️",
+      "🕰️",
+      "🗝️"
+    ],
+    "cols": 4,
+    "rows": 3,
+    "rtp": 96.19968693318914,
+    "rtpSource": "par",
+    "checksum": "0c0c71bc2851f96a2155b963eefa9be70cc101816bff6644dc96e335b747a3ce",
+    "ownership": "first_party"
+  },
+  {
+    "id": "arcade-de-bolsillo",
+    "title": "Arcade de Bolsillo",
+    "category": "Slots",
+    "engine": "lines",
+    "tag": "4×3 · Rodillos comodín",
+    "description": "En la pantalla de una consola de los noventa, un destello de píxeles convierte hasta tres rodillos enteros en comodines.",
+    "image": "/catalog/arcade-de-bolsillo.webp",
+    "accent": "#c9fa75",
+    "background": "#18172b",
+    "symbols": {
+      "W": {
+        "g": "👾",
+        "n": "Invasor de píxeles (comodín)",
+        "t": "wild"
+      },
+      "H1": {
+        "g": "🏆",
+        "n": "Trofeo de récord",
+        "t": "high"
+      },
+      "H2": {
+        "g": "💾",
+        "n": "Cartucho",
+        "t": "high"
+      },
+      "H3": {
+        "g": "✚",
+        "n": "Cruceta",
+        "t": "high"
+      },
+      "L1": {
+        "g": "🔋",
+        "n": "Batería",
+        "t": "low"
+      },
+      "L2": {
+        "g": "🕹️",
+        "n": "Palanca de prueba",
+        "t": "low"
+      },
+      "L3": {
+        "g": "🟥",
+        "n": "Botón de salto",
+        "t": "low"
+      }
+    },
+    "cover": [
+      "💾",
+      "✚",
+      "🏆",
+      "🔋"
+    ],
+    "cols": 4,
+    "rows": 3,
+    "rtp": 95.97789341543408,
+    "rtpSource": "par",
+    "checksum": "6c112829f4b676d62a3d875c3a6d0e3c18f1b8120c71a63a65ac3f46e157593e",
+    "ownership": "first_party"
+  },
+  {
+    "id": "estacion-aurora",
+    "title": "Estación Aurora",
+    "category": "Slots",
+    "engine": "lines",
+    "tag": "4×3 · Respin con bloqueo",
+    "description": "La escarcha fija los símbolos que caen en la base polar. Las casillas vacías vuelven a girar mientras se fijen símbolos nuevos. Una pantalla llena con un mismo símbolo y comodines multiplica el pago por 6.",
+    "image": "/catalog/estacion-aurora.webp",
+    "accent": "#7df6c1",
+    "background": "#0a2135",
+    "symbols": {
+      "W": {
+        "g": "❄️",
+        "n": "Aurora helada (comodín)",
+        "t": "wild"
+      },
+      "H1": {
+        "g": "📡",
+        "n": "Antena polar",
+        "t": "high"
+      },
+      "H2": {
+        "g": "🧊",
+        "n": "Núcleo de hielo",
+        "t": "high"
+      },
+      "H3": {
+        "g": "🛷",
+        "n": "Trineo de expedición",
+        "t": "high"
+      },
+      "L1": {
+        "g": "🧭",
+        "n": "Brújula de campo",
+        "t": "low"
+      },
+      "L2": {
+        "g": "🥽",
+        "n": "Gafas de ventisca",
+        "t": "low"
+      },
+      "L3": {
+        "g": "🧤",
+        "n": "Guantes térmicos",
+        "t": "low"
+      },
+      "X": {
+        "g": "",
+        "n": "Vacío",
+        "t": "blank"
+      }
+    },
+    "cover": [
+      "📡",
+      "🛷",
+      "🧭",
+      "🧊"
+    ],
+    "cols": 4,
+    "rows": 3,
+    "rtp": 96.08223964430826,
+    "rtpSource": "par",
+    "checksum": "8e3d35668dbba7c9d5fac503e688af538267b5393f6e3e84ee5141e515427bb5",
+    "ownership": "first_party"
+  },
+  {
+    "id": "expreso-polar",
+    "title": "Expreso Polar",
+    "category": "Slots",
+    "engine": "ways",
+    "tag": "5×4 · 1.024 ways · Cascadas",
+    "description": "Cada cascada hace avanzar el paisaje nevado y eleva el multiplicador hasta ×6. En giros gratis, el expreso llega a ×12.",
+    "image": "/catalog/expreso-polar.webp",
+    "accent": "#ffc477",
+    "background": "#09182d",
+    "symbols": {
+      "W": {
+        "g": "🚆",
+        "n": "Expreso plateado (comodín)",
+        "t": "wild"
+      },
+      "S": {
+        "g": "🚉",
+        "n": "Andén de montaña (scatter)",
+        "t": "scatter"
+      },
+      "H1": {
+        "g": "🚂",
+        "n": "Locomotora nocturna",
+        "t": "high"
+      },
+      "H2": {
+        "g": "🕰️",
+        "n": "Reloj de estación",
+        "t": "high"
+      },
+      "H3": {
+        "g": "🎫",
+        "n": "Billete perforado",
+        "t": "high"
+      },
+      "H4": {
+        "g": "🏮",
+        "n": "Farol del guardavía",
+        "t": "high"
+      },
+      "L1": {
+        "g": "🧳",
+        "n": "Maleta de cuero",
+        "t": "low"
+      },
+      "L2": {
+        "g": "🧣",
+        "n": "Bufanda de viaje",
+        "t": "low"
+      },
+      "L3": {
+        "g": "🔔",
+        "n": "Campana del andén",
+        "t": "low"
+      },
+      "L4": {
+        "g": "🌲",
+        "n": "Pino nevado",
+        "t": "low"
+      }
+    },
+    "cover": [
+      "🚂",
+      "🕰️",
+      "🎫",
+      "🏮"
+    ],
+    "cols": 5,
+    "rows": 4,
+    "rtp": 96.34308339003695,
+    "rtpSource": "par",
+    "checksum": "3b80014b3695afd8a71f7a7e2d3a1ad1a66df2cb4945a9680a32e8b51b51db02",
+    "ownership": "first_party"
+  },
+  {
+    "id": "mision-titan",
+    "title": "Misión Titán",
+    "category": "Slots",
+    "engine": "ways",
+    "tag": "6×3 · 729 ways · Cascadas",
+    "description": "Cada cascada acerca el despegue. La cuenta regresiva lleva el multiplicador hasta ×10, o ×20 en giros gratis.",
+    "image": "/catalog/mision-titan.webp",
+    "accent": "#ffb35d",
+    "background": "#271524",
+    "symbols": {
+      "W": {
+        "g": "🚀",
+        "n": "Cohete de ascenso (comodín)",
+        "t": "wild"
+      },
+      "S": {
+        "g": "🪐",
+        "n": "Saturno en el horizonte (scatter)",
+        "t": "scatter"
+      },
+      "H1": {
+        "g": "🤖",
+        "n": "Rover de exploración",
+        "t": "high"
+      },
+      "H2": {
+        "g": "👨‍🚀",
+        "n": "Casco de expedición",
+        "t": "high"
+      },
+      "H3": {
+        "g": "🛰️",
+        "n": "Módulo orbital",
+        "t": "high"
+      },
+      "H4": {
+        "g": "⛽",
+        "n": "Depósito de combustible",
+        "t": "high"
+      },
+      "L1": {
+        "g": "🦾",
+        "n": "Brazo robótico",
+        "t": "low"
+      },
+      "L2": {
+        "g": "🔭",
+        "n": "Telescopio de la colonia",
+        "t": "low"
+      },
+      "L3": {
+        "g": "🧪",
+        "n": "Muestra de metano",
+        "t": "low"
+      },
+      "L4": {
+        "g": "🔌",
+        "n": "Conector del hábitat",
+        "t": "low"
+      }
+    },
+    "cover": [
+      "🤖",
+      "👨‍🚀",
+      "🛰️",
+      "⛽"
+    ],
+    "cols": 6,
+    "rows": 3,
+    "rtp": 95.76946875013881,
+    "rtpSource": "par",
+    "checksum": "3c8d7c18d5a99deff59675beb0beafdb23748d674bd5691c43a43111bed10ac2",
+    "ownership": "first_party"
+  },
+  {
+    "id": "ciudad-de-vapor",
+    "title": "Ciudad de Vapor",
+    "category": "Slots",
+    "engine": "ways",
+    "tag": "6×4 · 4.096 ways · Cascadas",
+    "description": "Las cascadas suben la presión de las calderas hasta ×8. En giros gratis, el manómetro llega a ×16.",
+    "image": "/catalog/ciudad-de-vapor.webp",
+    "accent": "#f6bb79",
+    "background": "#241914",
+    "symbols": {
+      "W": {
+        "g": "⚙️",
+        "n": "Engranaje maestro (comodín)",
+        "t": "wild"
+      },
+      "S": {
+        "g": "🏭",
+        "n": "Estación de vapor (scatter)",
+        "t": "scatter"
+      },
+      "H1": {
+        "g": "🎈",
+        "n": "Dirigible de cobre",
+        "t": "high"
+      },
+      "H2": {
+        "g": "♨️",
+        "n": "Caldera industrial",
+        "t": "high"
+      },
+      "H3": {
+        "g": "🎛️",
+        "n": "Manómetro",
+        "t": "high"
+      },
+      "H4": {
+        "g": "🌀",
+        "n": "Hélice de latón",
+        "t": "high"
+      },
+      "L1": {
+        "g": "🔩",
+        "n": "Perno de acero",
+        "t": "low"
+      },
+      "L2": {
+        "g": "🛢️",
+        "n": "Barril de lubricante",
+        "t": "low"
+      },
+      "L3": {
+        "g": "🔧",
+        "n": "Llave de taller",
+        "t": "low"
+      },
+      "L4": {
+        "g": "⛓️",
+        "n": "Cadena de transmisión",
+        "t": "low"
+      }
+    },
+    "cover": [
+      "🌀",
+      "🎛️",
+      "♨️",
+      "🎈"
+    ],
+    "cols": 6,
+    "rows": 4,
+    "rtp": 95.21134921501944,
+    "rtpSource": "par",
+    "checksum": "f8df268b77867a389e5ab705fffbf1580951b6a3e42afbfddbec5c49a02efa48",
+    "ownership": "first_party"
+  },
+  {
+    "id": "el-palacio-de-cristal",
+    "title": "El Palacio de Cristal",
+    "category": "Slots",
+    "engine": "ways",
+    "tag": "5×5 · 3.125 ways · Cascadas",
+    "description": "Cada cascada ilumina el vitral del palacio. El multiplicador llega a ×7 en el salón y a ×21 durante los giros gratis.",
+    "image": "/catalog/el-palacio-de-cristal.webp",
+    "accent": "#aaf3ff",
+    "background": "#1c2041",
+    "symbols": {
+      "W": {
+        "g": "💠",
+        "n": "Roseta de cristal (comodín)",
+        "t": "wild"
+      },
+      "S": {
+        "g": "🏰",
+        "n": "Palacio invernal (scatter)",
+        "t": "scatter"
+      },
+      "H1": {
+        "g": "👑",
+        "n": "Corona helada",
+        "t": "high"
+      },
+      "H2": {
+        "g": "🪄",
+        "n": "Cetro de cristal",
+        "t": "high"
+      },
+      "H3": {
+        "g": "🪞",
+        "n": "Espejo de la corte",
+        "t": "high"
+      },
+      "H4": {
+        "g": "🌹",
+        "n": "Rosa de hielo",
+        "t": "high"
+      },
+      "L1": {
+        "g": "🕯️",
+        "n": "Vela del salón",
+        "t": "low"
+      },
+      "L2": {
+        "g": "💍",
+        "n": "Anillo de plata",
+        "t": "low"
+      },
+      "L3": {
+        "g": "🦢",
+        "n": "Cisne tallado",
+        "t": "low"
+      },
+      "L4": {
+        "g": "🔷",
+        "n": "Fragmento de vitral",
+        "t": "low"
+      }
+    },
+    "cover": [
+      "👑",
+      "🪄",
+      "🌹",
+      "🪞"
+    ],
+    "cols": 5,
+    "rows": 5,
+    "rtp": 97.03285546500635,
+    "rtpSource": "par",
+    "checksum": "ea3987c3711fb6d5e0501255168a5ea850792e07805786ac109fa38eb69659d7",
+    "ownership": "first_party"
+  },
+  {
+    "id": "volcan-de-obsidiana",
+    "title": "Volcán de Obsidiana",
+    "category": "Slots",
+    "engine": "ways",
+    "tag": "5×4 · 1.024 ways · Cascadas",
+    "description": "Las grietas se encienden con cada cascada hasta ×9. Los giros gratis arrancan en ×2 y llegan a ×18.",
+    "image": "/catalog/volcan-de-obsidiana.webp",
+    "accent": "#ff9257",
+    "background": "#1a101c",
+    "symbols": {
+      "W": {
+        "g": "🌋",
+        "n": "Volcán (comodín)",
+        "t": "wild"
+      },
+      "S": {
+        "g": "🔥",
+        "n": "Núcleo de magma (scatter)",
+        "t": "scatter"
+      },
+      "H1": {
+        "g": "🪨",
+        "n": "Obsidiana tallada",
+        "t": "high"
+      },
+      "H2": {
+        "g": "🥽",
+        "n": "Máscara de exploración",
+        "t": "high"
+      },
+      "H3": {
+        "g": "💎",
+        "n": "Cristal de cueva",
+        "t": "high"
+      },
+      "H4": {
+        "g": "⛏️",
+        "n": "Pico de geólogo",
+        "t": "high"
+      },
+      "L1": {
+        "g": "🧯",
+        "n": "Extintor",
+        "t": "low"
+      },
+      "L2": {
+        "g": "🪣",
+        "n": "Cubo de muestras",
+        "t": "low"
+      },
+      "L3": {
+        "g": "🔦",
+        "n": "Linterna",
+        "t": "low"
+      },
+      "L4": {
+        "g": "🧤",
+        "n": "Guante térmico",
+        "t": "low"
+      }
+    },
+    "cover": [
+      "🪨",
+      "🥽",
+      "💎",
+      "🔥"
+    ],
+    "cols": 5,
+    "rows": 4,
+    "rtp": 96.23552862271761,
+    "rtpSource": "par",
+    "checksum": "1017057f184ef58746b6093293328d76e11dbf02d7697b9a07b9b16d00ae441a",
+    "ownership": "first_party"
+  },
+  {
+    "id": "biblioteca-de-los-mapas-imposibles",
+    "title": "Biblioteca de los Mapas Imposibles",
+    "category": "Slots",
+    "engine": "ways",
+    "tag": "6×3 · 729 ways · Cascadas",
+    "description": "Cada cascada traza un tramo de la ruta hasta ×7. En giros gratis, el último tramo alcanza ×13.",
+    "image": "/catalog/biblioteca-de-los-mapas-imposibles.webp",
+    "accent": "#f5cc84",
+    "background": "#1b1327",
+    "symbols": {
+      "W": {
+        "g": "🌀",
+        "n": "Ruta imposible (comodín)",
+        "t": "wild"
+      },
+      "S": {
+        "g": "🗝️",
+        "n": "Llave del archivo (scatter)",
+        "t": "scatter"
+      },
+      "H1": {
+        "g": "📖",
+        "n": "Atlas imposible",
+        "t": "high"
+      },
+      "H2": {
+        "g": "🧭",
+        "n": "Astrolabio",
+        "t": "high"
+      },
+      "H3": {
+        "g": "🪶",
+        "n": "Pluma de cartógrafo",
+        "t": "high"
+      },
+      "H4": {
+        "g": "🔴",
+        "n": "Sello de cera",
+        "t": "high"
+      },
+      "L1": {
+        "g": "📜",
+        "n": "Pergamino",
+        "t": "low"
+      },
+      "L2": {
+        "g": "🪜",
+        "n": "Escalera móvil",
+        "t": "low"
+      },
+      "L3": {
+        "g": "🕯️",
+        "n": "Vela de lectura",
+        "t": "low"
+      },
+      "L4": {
+        "g": "📐",
+        "n": "Escuadra",
+        "t": "low"
+      }
+    },
+    "cover": [
+      "📖",
+      "🧭",
+      "🪶",
+      "🔴"
+    ],
+    "cols": 6,
+    "rows": 3,
+    "rtp": 95.54302127269861,
+    "rtpSource": "par",
+    "checksum": "629dea76d246594232cee51cfc0c3c7186eb9e4e26af6cc76ca503828ffc3a74",
+    "ownership": "first_party"
+  },
+  {
+    "id": "bosque-bioluminiscente",
+    "title": "Bosque Bioluminiscente",
+    "category": "Slots",
+    "engine": "ways",
+    "tag": "5×5 · 3.125 ways · Cascadas",
+    "description": "Las raíces se encienden en cadena. Cada cascada aumenta el multiplicador hasta ×6, o ×12 en giros gratis.",
+    "image": "/catalog/bosque-bioluminiscente.webp",
+    "accent": "#b5ff8b",
+    "background": "#071e24",
+    "symbols": {
+      "W": {
+        "g": "✨",
+        "n": "Polen luminoso (comodín)",
+        "t": "wild"
+      },
+      "S": {
+        "g": "🐌",
+        "n": "Caracol faro (scatter)",
+        "t": "scatter"
+      },
+      "H1": {
+        "g": "🍄",
+        "n": "Hongo linterna",
+        "t": "high"
+      },
+      "H2": {
+        "g": "🦋",
+        "n": "Polilla de luna",
+        "t": "high"
+      },
+      "H3": {
+        "g": "🌼",
+        "n": "Flor de medianoche",
+        "t": "high"
+      },
+      "H4": {
+        "g": "🌱",
+        "n": "Semilla brillante",
+        "t": "high"
+      },
+      "L1": {
+        "g": "🍃",
+        "n": "Hoja luminosa",
+        "t": "low"
+      },
+      "L2": {
+        "g": "🍂",
+        "n": "Hojarasca",
+        "t": "low"
+      },
+      "L3": {
+        "g": "🌿",
+        "n": "Helecho",
+        "t": "low"
+      },
+      "L4": {
+        "g": "🫐",
+        "n": "Baya nocturna",
+        "t": "low"
+      }
+    },
+    "cover": [
+      "🍄",
+      "🦋",
+      "🌼",
+      "🌱"
+    ],
+    "cols": 5,
+    "rows": 5,
+    "rtp": 95.11286187738128,
+    "rtpSource": "par",
+    "checksum": "3fc1a086fab68091e7f45b4c7a1cd08e82e753cb85ad01ea6c727e4c15010572",
+    "ownership": "first_party"
+  },
+  {
+    "id": "caravana-de-las-dunas",
+    "title": "Caravana de las Dunas",
+    "category": "Slots",
+    "engine": "ways",
+    "tag": "4×4 · 256 ways · Cascadas",
+    "description": "Cada cascada levanta otra duna hasta ×8. Los giros gratis cruzan el desierto con multiplicadores de ×3 a ×14.",
+    "image": "/catalog/caravana-de-las-dunas.webp",
+    "accent": "#ffd184",
+    "background": "#422537",
+    "symbols": {
+      "W": {
+        "g": "🌞",
+        "n": "Sol del desierto (comodín)",
+        "t": "wild"
+      },
+      "S": {
+        "g": "🏺",
+        "n": "Ánfora del oasis (scatter)",
+        "t": "scatter"
+      },
+      "H1": {
+        "g": "🐪",
+        "n": "Camello de la caravana",
+        "t": "high"
+      },
+      "H2": {
+        "g": "🧶",
+        "n": "Tapiz tejido",
+        "t": "high"
+      },
+      "H3": {
+        "g": "🧭",
+        "n": "Brújula de latón",
+        "t": "high"
+      },
+      "H4": {
+        "g": "🫙",
+        "n": "Tarro de especias",
+        "t": "high"
+      },
+      "L1": {
+        "g": "🌴",
+        "n": "Palmera datilera",
+        "t": "low"
+      },
+      "L2": {
+        "g": "🪔",
+        "n": "Lámpara de aceite",
+        "t": "low"
+      },
+      "L3": {
+        "g": "🧺",
+        "n": "Cesta de mimbre",
+        "t": "low"
+      },
+      "L4": {
+        "g": "🦂",
+        "n": "Escorpión de arena",
+        "t": "low"
+      }
+    },
+    "cover": [
+      "🐪",
+      "🧶",
+      "🧭",
+      "🫙"
+    ],
+    "cols": 4,
+    "rows": 4,
+    "rtp": 96.6163683808972,
+    "rtpSource": "par",
+    "checksum": "abd1d25cc44424c491cb23c5209063ebdec888529fe25b56c2d776514ea94646",
+    "ownership": "first_party"
+  },
+  {
+    "id": "cumbre-de-los-condores",
+    "title": "Cumbre de los Cóndores",
+    "category": "Slots",
+    "engine": "ways",
+    "tag": "6×4 · 4.096 ways · Cascadas",
+    "description": "El altímetro escala de ×1 a ×10 con las cascadas. En giros gratis parte en ×2 y alcanza ×16.",
+    "image": "/catalog/cumbre-de-los-condores.webp",
+    "accent": "#f5bd66",
+    "background": "#193349",
+    "symbols": {
+      "W": {
+        "g": "🏔️",
+        "n": "Cumbre nevada (comodín)",
+        "t": "wild"
+      },
+      "S": {
+        "g": "🏁",
+        "n": "Bandera de cumbre (scatter)",
+        "t": "scatter"
+      },
+      "H1": {
+        "g": "🦅",
+        "n": "Cóndor andino",
+        "t": "high"
+      },
+      "H2": {
+        "g": "🚰",
+        "n": "Cantimplora",
+        "t": "high"
+      },
+      "H3": {
+        "g": "🪢",
+        "n": "Cuerda de escalada",
+        "t": "high"
+      },
+      "H4": {
+        "g": "🗺️",
+        "n": "Mapa topográfico",
+        "t": "high"
+      },
+      "L1": {
+        "g": "🥾",
+        "n": "Bota de montaña",
+        "t": "low"
+      },
+      "L2": {
+        "g": "🧥",
+        "n": "Chaqueta cortaviento",
+        "t": "low"
+      },
+      "L3": {
+        "g": "🎒",
+        "n": "Mochila",
+        "t": "low"
+      },
+      "L4": {
+        "g": "🎿",
+        "n": "Esquís de travesía",
+        "t": "low"
+      }
+    },
+    "cover": [
+      "🦅",
+      "🚰",
+      "🪢",
+      "🗺️"
+    ],
+    "cols": 6,
+    "rows": 4,
+    "rtp": 95.7825333765264,
+    "rtpSource": "par",
+    "checksum": "1c2e9f1b90def9feeb4af330f0b523ec9255100d88a3406e88324f43acf9f1e0",
+    "ownership": "first_party"
+  },
+  {
+    "id": "meteoritos-del-canon",
+    "title": "Meteoritos del Cañón",
+    "category": "Slots",
+    "engine": "ways",
+    "tag": "5×4 · 1.024 ways · Cascadas",
+    "description": "Cada cascada intensifica la lluvia de meteoros hasta ×12. En giros gratis, la lluvia alcanza ×24.",
+    "image": "/catalog/meteoritos-del-canon.webp",
+    "accent": "#a4e9fa",
+    "background": "#11152c",
+    "symbols": {
+      "W": {
+        "g": "☄️",
+        "n": "Meteoro (comodín)",
+        "t": "wild"
+      },
+      "S": {
+        "g": "🌠",
+        "n": "Estela celeste (scatter)",
+        "t": "scatter"
+      },
+      "H1": {
+        "g": "🔭",
+        "n": "Telescopio portátil",
+        "t": "high"
+      },
+      "H2": {
+        "g": "🪨",
+        "n": "Fragmento de meteorito",
+        "t": "high"
+      },
+      "H3": {
+        "g": "📷",
+        "n": "Cámara de campo",
+        "t": "high"
+      },
+      "H4": {
+        "g": "📡",
+        "n": "Antena de rastreo",
+        "t": "high"
+      },
+      "L1": {
+        "g": "🔋",
+        "n": "Batería auxiliar",
+        "t": "low"
+      },
+      "L2": {
+        "g": "🎙️",
+        "n": "Grabadora de campo",
+        "t": "low"
+      },
+      "L3": {
+        "g": "⛺",
+        "n": "Tienda del campamento",
+        "t": "low"
+      },
+      "L4": {
+        "g": "🌙",
+        "n": "Luna creciente",
+        "t": "low"
+      }
+    },
+    "cover": [
+      "🔭",
+      "🪨",
+      "📷",
+      "📡"
+    ],
+    "cols": 5,
+    "rows": 4,
+    "rtp": 96.4956544363491,
+    "rtpSource": "par",
+    "checksum": "9279a6bfa7ac4e027abd081305812f4843e56d26311d7b11ab75e496129d9896",
+    "ownership": "first_party"
+  },
+  {
+    "id": "la-opera-de-las-sombras",
+    "title": "La Ópera de las Sombras",
+    "category": "Slots",
+    "engine": "ways",
+    "tag": "5×4 · 1.024 ways · Segundo acto",
+    "description": "El telón abre con cascadas de ×1 a ×6. Tres telones llevan al segundo acto, donde los giros gratis empiezan en ×3 y llegan a ×15.",
+    "image": "/catalog/la-opera-de-las-sombras.webp",
+    "accent": "#f0bc72",
+    "background": "#1b0b16",
+    "symbols": {
+      "W": {
+        "g": "🌒",
+        "n": "Sombra del escenario (comodín)",
+        "t": "wild"
+      },
+      "S": {
+        "g": "🎦",
+        "n": "Telón del segundo acto (scatter)",
+        "t": "scatter"
+      },
+      "H1": {
+        "g": "🎭",
+        "n": "Máscara de ópera",
+        "t": "high"
+      },
+      "H2": {
+        "g": "📖",
+        "n": "Libreto",
+        "t": "high"
+      },
+      "H3": {
+        "g": "🕎",
+        "n": "Candelabro",
+        "t": "high"
+      },
+      "H4": {
+        "g": "🎻",
+        "n": "Violín",
+        "t": "high"
+      },
+      "L1": {
+        "g": "🪶",
+        "n": "Pluma de la soprano",
+        "t": "low"
+      },
+      "L2": {
+        "g": "🪭",
+        "n": "Abanico de palco",
+        "t": "low"
+      },
+      "L3": {
+        "g": "🎟️",
+        "n": "Entrada de platea",
+        "t": "low"
+      },
+      "L4": {
+        "g": "🥀",
+        "n": "Rosa marchita",
+        "t": "low"
+      }
+    },
+    "cover": [
+      "🎭",
+      "📖",
+      "🕎",
+      "🎻"
+    ],
+    "cols": 5,
+    "rows": 4,
+    "rtp": 96.36952622985011,
+    "rtpSource": "par",
+    "checksum": "d6eaf45454f033a69d77dabaeb9fed8fdaefd93e72e17fcbb8077b715aefd7c1",
+    "ownership": "first_party"
+  },
+  {
+    "id": "la-mansion-de-los-espejos",
+    "title": "La Mansión de los Espejos",
+    "category": "Slots",
+    "engine": "ways",
+    "tag": "6×3 · 729 ways · Cascadas de reflejos",
+    "description": "Los rodillos se emparejan desde los extremos hacia el centro. Las cascadas base alternan ×1 y ×2 antes de subir a ×5. Tres espejos abren siete giros gratis.",
+    "image": "/catalog/la-mansion-de-los-espejos.webp",
+    "accent": "#a8e9e7",
+    "background": "#0c1526",
+    "symbols": {
+      "W": {
+        "g": "👤",
+        "n": "Silueta reflejada (comodín)",
+        "t": "wild"
+      },
+      "S": {
+        "g": "🪞",
+        "n": "Espejo de salón (scatter)",
+        "t": "scatter"
+      },
+      "H1": {
+        "g": "🗝️",
+        "n": "Llave de la mansión",
+        "t": "high"
+      },
+      "H2": {
+        "g": "🖼️",
+        "n": "Retrato familiar",
+        "t": "high"
+      },
+      "H3": {
+        "g": "🕰️",
+        "n": "Reloj de sobremesa",
+        "t": "high"
+      },
+      "H4": {
+        "g": "💍",
+        "n": "Anillo de plata",
+        "t": "high"
+      },
+      "L1": {
+        "g": "🚪",
+        "n": "Puerta del pasillo",
+        "t": "low"
+      },
+      "L2": {
+        "g": "🕯️",
+        "n": "Vela del vestíbulo",
+        "t": "low"
+      },
+      "L3": {
+        "g": "🪟",
+        "n": "Ventana empañada",
+        "t": "low"
+      },
+      "L4": {
+        "g": "🪑",
+        "n": "Silla del salón",
+        "t": "low"
+      }
+    },
+    "cover": [
+      "🪞",
+      "🗝️",
+      "🖼️",
+      "🕰️"
+    ],
+    "cols": 6,
+    "rows": 3,
+    "rtp": 96.34317275000276,
+    "rtpSource": "par",
+    "checksum": "34bd385f746830a524397c5aaf3051712047a71611a3aab536516593907b39a3",
+    "ownership": "first_party"
+  },
+  {
+    "id": "carnaval-de-barranquilla",
+    "title": "Carnaval de Barranquilla",
+    "category": "Slots",
+    "engine": "anywhere",
+    "tag": "6×5 · Caídas · Confeti multiplicador",
+    "description": "Ocho símbolos iguales pagan en cualquier posición. El confeti suma multiplicadores de hasta ×20, y durante los giros gratis esa suma se acumula.",
+    "image": "/catalog/carnaval-de-barranquilla.webp",
+    "accent": "#ffd24d",
+    "background": "#36153e",
+    "symbols": {
+      "S": {
+        "g": "🎊",
+        "n": "Remate del desfile (scatter)",
+        "t": "scatter"
+      },
+      "M": {
+        "g": "🎉",
+        "n": "Confeti multiplicador",
+        "t": "mult"
+      },
+      "H1": {
+        "g": "🎭",
+        "n": "Máscara de marimonda",
+        "t": "high"
+      },
+      "H2": {
+        "g": "🎠",
+        "n": "Carroza del desfile",
+        "t": "high"
+      },
+      "H3": {
+        "g": "🥁",
+        "n": "Tambor alegre",
+        "t": "high"
+      },
+      "H4": {
+        "g": "👒",
+        "n": "Sombrero vueltiao",
+        "t": "high"
+      },
+      "L1": {
+        "g": "🪇",
+        "n": "Maracas de cumbia",
+        "t": "low"
+      },
+      "L2": {
+        "g": "🪈",
+        "n": "Flauta de millo",
+        "t": "low"
+      },
+      "L3": {
+        "g": "🪶",
+        "n": "Pluma de comparsa",
+        "t": "low"
+      },
+      "L4": {
+        "g": "🌺",
+        "n": "Flor de cumbiambera",
+        "t": "low"
+      },
+      "L5": {
+        "g": "💃",
+        "n": "Bailarina de cumbia",
+        "t": "low"
+      }
+    },
+    "cover": [
+      "🎭",
+      "🥁",
+      "👒",
+      "🎠"
+    ],
+    "cols": 6,
+    "rows": 5,
+    "rtp": 97.15104759996152,
+    "rtpSource": "par",
+    "checksum": "14bc03c8fa1766747c39f857a0fb1cdee1f2844acf5658df7dfe2bc7f02ec58e",
+    "ownership": "first_party"
+  },
+  {
+    "id": "arepas-de-madrugada",
+    "title": "Arepas de Madrugada",
+    "category": "Slots",
+    "engine": "anywhere",
+    "tag": "5×4 · Paga en cualquier lugar · Pedidos",
+    "description": "Seis símbolos iguales completan un pedido. Tres comandas abren seis giros gratis. Cada campana que queda en un giro con premio suma ×2 al multiplicador.",
+    "image": "/catalog/arepas-de-madrugada.webp",
+    "accent": "#f5bd6e",
+    "background": "#181929",
+    "symbols": {
+      "S": {
+        "g": "🧾",
+        "n": "Comanda (scatter)",
+        "t": "scatter"
+      },
+      "M": {
+        "g": "🛎️",
+        "n": "Campana del mostrador",
+        "t": "mult"
+      },
+      "H1": {
+        "g": "🫓",
+        "n": "Arepa recién hecha",
+        "t": "high"
+      },
+      "H2": {
+        "g": "🍳",
+        "n": "Budare",
+        "t": "high"
+      },
+      "H3": {
+        "g": "🧀",
+        "n": "Queso de mano",
+        "t": "high"
+      },
+      "H4": {
+        "g": "🥤",
+        "n": "Papelón con limón",
+        "t": "high"
+      },
+      "L1": {
+        "g": "🧈",
+        "n": "Mantequilla",
+        "t": "low"
+      },
+      "L2": {
+        "g": "🌽",
+        "n": "Harina de maíz",
+        "t": "low"
+      },
+      "L3": {
+        "g": "🥑",
+        "n": "Aguacate",
+        "t": "low"
+      },
+      "L4": {
+        "g": "☕",
+        "n": "Café de madrugada",
+        "t": "low"
+      }
+    },
+    "cover": [
+      "🫓",
+      "🍳",
+      "🧀",
+      "🥤"
+    ],
+    "cols": 5,
+    "rows": 4,
+    "rtp": 96.67238650005899,
+    "rtpSource": "par",
+    "checksum": "3fffa23b158b58b03ab8a3cc4a7ef912b0fa4ab7775ddec174660b7655097382",
+    "ownership": "first_party"
+  },
+  {
+    "id": "cosecha-de-cacao",
+    "title": "Cosecha de Cacao",
+    "category": "Slots",
+    "engine": "anywhere",
+    "tag": "5×5 · Caídas · Del secadero al tostado",
+    "description": "Siete símbolos iguales pagan en cualquier posición. Cuatro sacos llevan la cosecha del secadero al tostado, donde salen más nibs y tabletas.",
+    "image": "/catalog/cosecha-de-cacao.webp",
+    "accent": "#ecc172",
+    "background": "#1d2416",
+    "symbols": {
+      "S": {
+        "g": "🛍️",
+        "n": "Saco de cacao (scatter)",
+        "t": "scatter"
+      },
+      "M": {
+        "g": "🔥",
+        "n": "Brasa multiplicadora",
+        "t": "mult"
+      },
+      "H1": {
+        "g": "🍫",
+        "n": "Tableta de cacao venezolano",
+        "t": "high"
+      },
+      "H2": {
+        "g": "🥣",
+        "n": "Mortero de piedra",
+        "t": "high"
+      },
+      "H3": {
+        "g": "🫘",
+        "n": "Mazorca de cacao",
+        "t": "high"
+      },
+      "H4": {
+        "g": "🌰",
+        "n": "Nibs de cacao",
+        "t": "high"
+      },
+      "L1": {
+        "g": "🧺",
+        "n": "Cesta de la finca",
+        "t": "low"
+      },
+      "L2": {
+        "g": "🍃",
+        "n": "Hoja de cacaotero",
+        "t": "low"
+      },
+      "L3": {
+        "g": "🪵",
+        "n": "Tablilla del secadero",
+        "t": "low"
+      },
+      "L4": {
+        "g": "🫙",
+        "n": "Frasco de la finca",
+        "t": "low"
+      },
+      "L5": {
+        "g": "🪣",
+        "n": "Balde de cosecha",
+        "t": "low"
+      }
+    },
+    "cover": [
+      "🫘",
+      "🍫",
+      "🥣",
+      "🌰"
+    ],
+    "cols": 5,
+    "rows": 5,
+    "rtp": 95.47844766706449,
+    "rtpSource": "par",
+    "checksum": "327b55a8d85d582925fe65d76fe508c5560a4d1debcea9995a9b7b8078f0c819",
+    "ownership": "first_party"
+  },
+  {
+    "id": "vinilos-del-barrio",
+    "title": "Vinilos del Barrio",
+    "category": "Slots",
+    "engine": "anywhere",
+    "tag": "6×4 · Caídas · Clave de salsa",
+    "description": "Seis símbolos iguales pagan en cualquier posición. Tres tocadiscos dan cinco giros gratis, donde las claves de percusión suman entre ×3 y ×12 al multiplicador de los giros con premio.",
+    "image": "/catalog/vinilos-del-barrio.webp",
+    "accent": "#febe65",
+    "background": "#182420",
+    "symbols": {
+      "S": {
+        "g": "📻",
+        "n": "Tocadiscos del barrio (scatter)",
+        "t": "scatter"
+      },
+      "M": {
+        "g": "🥢",
+        "n": "Claves multiplicadoras",
+        "t": "mult"
+      },
+      "H1": {
+        "g": "💿",
+        "n": "Vinilo de salsa",
+        "t": "high"
+      },
+      "H2": {
+        "g": "🪘",
+        "n": "Conga",
+        "t": "high"
+      },
+      "H3": {
+        "g": "🎺",
+        "n": "Trombón de la orquesta",
+        "t": "high"
+      },
+      "H4": {
+        "g": "🪇",
+        "n": "Maracas",
+        "t": "high"
+      },
+      "L1": {
+        "g": "🎹",
+        "n": "Piano del montuno",
+        "t": "low"
+      },
+      "L2": {
+        "g": "🎤",
+        "n": "Micrófono del sonero",
+        "t": "low"
+      },
+      "L3": {
+        "g": "🔔",
+        "n": "Campana salsera",
+        "t": "low"
+      },
+      "L4": {
+        "g": "🎼",
+        "n": "Partitura del arreglo",
+        "t": "low"
+      },
+      "L5": {
+        "g": "🔊",
+        "n": "Parlante de la pista",
+        "t": "low"
+      },
+      "L6": {
+        "g": "🎶",
+        "n": "Coro de la rueda",
+        "t": "low"
+      }
+    },
+    "cover": [
+      "💿",
+      "🪘",
+      "🎺",
+      "🪇"
+    ],
+    "cols": 6,
+    "rows": 4,
+    "rtp": 96.43090359987298,
+    "rtpSource": "par",
+    "checksum": "2ee7dcde53c38284be0c1bef40574b3d7ba4776bf86c1b83ce2a6b4ce490fbd9",
+    "ownership": "first_party"
+  },
+  {
+    "id": "taller-de-vidrio",
+    "title": "Taller de Vidrio",
+    "category": "Slots",
+    "engine": "anywhere",
+    "tag": "5×5 · Multiplicadores del horno",
+    "description": "Siete piezas iguales pagan en cualquier posición. Las brasas multiplican el premio y cuatro hornos abren ocho giros gratis.",
+    "image": "/catalog/taller-de-vidrio.webp",
+    "accent": "#ffb565",
+    "background": "#221016",
+    "symbols": {
+      "S": {
+        "g": "♨️",
+        "n": "Horno (scatter)",
+        "t": "scatter"
+      },
+      "M": {
+        "g": "☄️",
+        "n": "Brasa multiplicadora",
+        "t": "mult"
+      },
+      "H1": {
+        "g": "🔮",
+        "n": "Esfera de vidrio",
+        "t": "high"
+      },
+      "H2": {
+        "g": "🍷",
+        "n": "Copa soplada",
+        "t": "high"
+      },
+      "H3": {
+        "g": "🔥",
+        "n": "Soplete",
+        "t": "high"
+      },
+      "H4": {
+        "g": "🧱",
+        "n": "Molde refractario",
+        "t": "high"
+      },
+      "L1": {
+        "g": "🏺",
+        "n": "Jarrón",
+        "t": "low"
+      },
+      "L2": {
+        "g": "🫗",
+        "n": "Jarra",
+        "t": "low"
+      },
+      "L3": {
+        "g": "🔷",
+        "n": "Vidrio azul",
+        "t": "low"
+      },
+      "L4": {
+        "g": "🔶",
+        "n": "Vidrio ámbar",
+        "t": "low"
+      }
+    },
+    "cover": [
+      "🔥",
+      "🧱",
+      "🍷",
+      "🔮"
+    ],
+    "cols": 5,
+    "rows": 5,
+    "rtp": 96.22125489990549,
+    "rtpSource": "par",
+    "checksum": "1f5e4d3654983e1e2aca631e0697bd02fe2fae8f1c22e8ba5f9d6064e8030e90",
+    "ownership": "first_party"
+  },
+  {
+    "id": "dinosaurios-de-bolsillo",
+    "title": "Dinosaurios de Bolsillo",
+    "category": "Slots",
+    "engine": "anywhere",
+    "tag": "5×4 · Expedición prehistórica",
+    "description": "Seis hallazgos iguales pagan. Tres lupas te llevan del laboratorio a la prehistoria en seis giros gratis.",
+    "image": "/catalog/dinosaurios-de-bolsillo.webp",
+    "accent": "#c6ec81",
+    "background": "#102b2b",
+    "symbols": {
+      "S": {
+        "g": "🔍",
+        "n": "Lupa (scatter)",
+        "t": "scatter"
+      },
+      "M": {
+        "g": "🧬",
+        "n": "ADN multiplicador",
+        "t": "mult"
+      },
+      "H1": {
+        "g": "🥚",
+        "n": "Huevo de dinosaurio",
+        "t": "high"
+      },
+      "H2": {
+        "g": "🦴",
+        "n": "Hueso fósil",
+        "t": "high"
+      },
+      "H3": {
+        "g": "🟠",
+        "n": "Ámbar",
+        "t": "high"
+      },
+      "H4": {
+        "g": "🐾",
+        "n": "Huella fósil",
+        "t": "high"
+      },
+      "L1": {
+        "g": "🦕",
+        "n": "Saurópodo",
+        "t": "low"
+      },
+      "L2": {
+        "g": "🦖",
+        "n": "Tiranosaurio",
+        "t": "low"
+      },
+      "L3": {
+        "g": "🌿",
+        "n": "Helecho",
+        "t": "low"
+      },
+      "L4": {
+        "g": "🪨",
+        "n": "Roca sedimentaria",
+        "t": "low"
+      },
+      "L5": {
+        "g": "🪶",
+        "n": "Pluma fósil",
+        "t": "low"
+      }
+    },
+    "cover": [
+      "🥚",
+      "🦴",
+      "🟠",
+      "🐾"
+    ],
+    "cols": 5,
+    "rows": 4,
+    "rtp": 95.31895099996032,
+    "rtpSource": "par",
+    "checksum": "a34bfee0272fb1decfd8485a1630ffe13ae68e5b4bfffb5f46faaa40d4b21068",
+    "ownership": "first_party"
+  },
+  {
+    "id": "mercado-de-los-alquimistas",
+    "title": "Mercado de los Alquimistas",
+    "category": "Slots",
+    "engine": "anywhere",
+    "tag": "6×4 · Pociones multiplicadoras",
+    "description": "Ocho símbolos iguales pagan. Las pociones suman sus multiplicadores y cuatro sellos conceden cinco giros gratis.",
+    "image": "/catalog/mercado-de-los-alquimistas.webp",
+    "accent": "#e1f28b",
+    "background": "#201132",
+    "symbols": {
+      "S": {
+        "g": "🔏",
+        "n": "Sello del gremio (scatter)",
+        "t": "scatter"
+      },
+      "M": {
+        "g": "🧪",
+        "n": "Poción multiplicadora",
+        "t": "mult"
+      },
+      "H1": {
+        "g": "📕",
+        "n": "Grimorio",
+        "t": "high"
+      },
+      "H2": {
+        "g": "⚗️",
+        "n": "Frasco de destilación",
+        "t": "high"
+      },
+      "H3": {
+        "g": "⚖️",
+        "n": "Balanza del mercado",
+        "t": "high"
+      },
+      "H4": {
+        "g": "🍲",
+        "n": "Caldero",
+        "t": "high"
+      },
+      "L1": {
+        "g": "🧂",
+        "n": "Sal de roca",
+        "t": "low"
+      },
+      "L2": {
+        "g": "🍄",
+        "n": "Seta lunar",
+        "t": "low"
+      },
+      "L3": {
+        "g": "🧄",
+        "n": "Raíz blanca",
+        "t": "low"
+      },
+      "L4": {
+        "g": "🧿",
+        "n": "Amuleto de la suerte",
+        "t": "low"
+      },
+      "L5": {
+        "g": "🪙",
+        "n": "Moneda del gremio",
+        "t": "low"
+      }
+    },
+    "cover": [
+      "⚗️",
+      "🍲",
+      "⚖️",
+      "📕"
+    ],
+    "cols": 6,
+    "rows": 4,
+    "rtp": 95.72410006691149,
+    "rtpSource": "par",
+    "checksum": "f798648dd18cf1325a4144c2a3a59df8c3d8398ea84a9eb36dfc61d9b6ffc17e",
+    "ownership": "first_party"
+  },
+  {
+    "id": "rescate-en-marte",
+    "title": "Rescate en Marte",
+    "category": "Slots",
+    "engine": "anywhere",
+    "tag": "5×5 · Radar de rescate",
+    "description": "Siete equipos iguales pagan. El radar multiplica el premio y cuatro señales de auxilio activan siete giros gratis.",
+    "image": "/catalog/rescate-en-marte.webp",
+    "accent": "#91f3da",
+    "background": "#2c1519",
+    "symbols": {
+      "S": {
+        "g": "🆘",
+        "n": "Señal de auxilio (scatter)",
+        "t": "scatter"
+      },
+      "M": {
+        "g": "📡",
+        "n": "Radar multiplicador",
+        "t": "mult"
+      },
+      "H1": {
+        "g": "🚙",
+        "n": "Vehículo de rescate",
+        "t": "high"
+      },
+      "H2": {
+        "g": "🛸",
+        "n": "Dron explorador",
+        "t": "high"
+      },
+      "H3": {
+        "g": "🚨",
+        "n": "Baliza de emergencia",
+        "t": "high"
+      },
+      "H4": {
+        "g": "☀️",
+        "n": "Panel solar",
+        "t": "high"
+      },
+      "L1": {
+        "g": "🔋",
+        "n": "Batería",
+        "t": "low"
+      },
+      "L2": {
+        "g": "🧭",
+        "n": "Navegador",
+        "t": "low"
+      },
+      "L3": {
+        "g": "⛑️",
+        "n": "Casco de rescate",
+        "t": "low"
+      },
+      "L4": {
+        "g": "🛰️",
+        "n": "Satélite de enlace",
+        "t": "low"
+      },
+      "L5": {
+        "g": "🪨",
+        "n": "Roca marciana",
+        "t": "low"
+      }
+    },
+    "cover": [
+      "🛸",
+      "☀️",
+      "🚨",
+      "🚙"
+    ],
+    "cols": 5,
+    "rows": 5,
+    "rtp": 95.59006450013142,
+    "rtpSource": "par",
+    "checksum": "ec7af2372bcf1478cae4206d9c7ca7ef5318196bb10bf88be5407d846a2677f4",
+    "ownership": "first_party"
+  },
+  {
+    "id": "gran-premio-de-karts",
+    "title": "Gran Premio de Karts",
+    "category": "Slots",
+    "engine": "anywhere",
+    "tag": "7×3 · Tablero luminoso",
+    "description": "Seis piezas iguales pagan. El tablero luminoso multiplica premios y tres semáforos dan cuatro giros gratis.",
+    "image": "/catalog/gran-premio-de-karts.webp",
+    "accent": "#f7ee56",
+    "background": "#171d32",
+    "symbols": {
+      "S": {
+        "g": "🚦",
+        "n": "Semáforo de salida (scatter)",
+        "t": "scatter"
+      },
+      "M": {
+        "g": "💡",
+        "n": "Tablero multiplicador",
+        "t": "mult"
+      },
+      "H1": {
+        "g": "🏁",
+        "n": "Bandera a cuadros",
+        "t": "high"
+      },
+      "H2": {
+        "g": "🕹️",
+        "n": "Volante de competición",
+        "t": "high"
+      },
+      "H3": {
+        "g": "🪖",
+        "n": "Casco de piloto",
+        "t": "high"
+      },
+      "H4": {
+        "g": "🛞",
+        "n": "Neumático de kart",
+        "t": "high"
+      },
+      "L1": {
+        "g": "⏱️",
+        "n": "Cronómetro",
+        "t": "low"
+      },
+      "L2": {
+        "g": "🧤",
+        "n": "Guante de piloto",
+        "t": "low"
+      },
+      "L3": {
+        "g": "🔧",
+        "n": "Llave de boxes",
+        "t": "low"
+      },
+      "L4": {
+        "g": "📣",
+        "n": "Megáfono",
+        "t": "low"
+      },
+      "L5": {
+        "g": "🏆",
+        "n": "Trofeo",
+        "t": "low"
+      },
+      "L6": {
+        "g": "🎟️",
+        "n": "Pase de paddock",
+        "t": "low"
+      }
+    },
+    "cover": [
+      "🪖",
+      "🕹️",
+      "🛞",
+      "🏁"
+    ],
+    "cols": 7,
+    "rows": 3,
+    "rtp": 96.02800999995488,
+    "rtpSource": "par",
+    "checksum": "a1513ed239604d0e1e82a35c92c9e9ae93952d8d252a6e8266956b0ab176264d",
+    "ownership": "first_party"
+  },
+  {
+    "id": "la-noche-de-los-faros",
+    "title": "La Noche de los Faros",
+    "category": "Slots",
+    "engine": "anywhere",
+    "tag": "4×6 · Haz multiplicador",
+    "description": "Siete símbolos iguales pagan. El haz multiplica el premio y cuatro campanas de guardia encienden nueve giros gratis.",
+    "image": "/catalog/la-noche-de-los-faros.webp",
+    "accent": "#ffe6a0",
+    "background": "#0d192a",
+    "symbols": {
+      "S": {
+        "g": "🔔",
+        "n": "Campana de guardia (scatter)",
+        "t": "scatter"
+      },
+      "M": {
+        "g": "🔦",
+        "n": "Haz multiplicador",
+        "t": "mult"
+      },
+      "H1": {
+        "g": "🗼",
+        "n": "Faro costero",
+        "t": "high"
+      },
+      "H2": {
+        "g": "📻",
+        "n": "Radio de guardia",
+        "t": "high"
+      },
+      "H3": {
+        "g": "🗺️",
+        "n": "Carta náutica",
+        "t": "high"
+      },
+      "H4": {
+        "g": "🛟",
+        "n": "Boya salvavidas",
+        "t": "high"
+      },
+      "L1": {
+        "g": "⚓",
+        "n": "Ancla",
+        "t": "low"
+      },
+      "L2": {
+        "g": "🛥️",
+        "n": "Lancha de guardia",
+        "t": "low"
+      },
+      "L3": {
+        "g": "🌊",
+        "n": "Ola de rompiente",
+        "t": "low"
+      },
+      "L4": {
+        "g": "🐚",
+        "n": "Caracola",
+        "t": "low"
+      }
+    },
+    "cover": [
+      "🗼",
+      "📻",
+      "🛟",
+      "🗺️"
+    ],
+    "cols": 4,
+    "rows": 6,
+    "rtp": 95.59612186653746,
+    "rtpSource": "par",
+    "checksum": "94f4d8798ddd4660155b7e675f6d38c0ff292445cc0d336b7d36862e4d3b1ea6",
+    "ownership": "first_party"
+  }
+]

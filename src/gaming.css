@@ -1,0 +1,1393 @@
+/* Market Lotto: game artwork, charcoal surfaces and a single luminous accent. */
+:root {
+  color-scheme: dark;
+  --canvas: #101214;
+  --surface: #191c1f;
+  --surface-raised: #202428;
+  --accent: #d4f57a;
+  --blue: var(--accent);
+  --navy: #f4f5ef;
+  --muted: #9da5a7;
+  --line: #2d3336;
+  --background: var(--canvas);
+  --foreground: #edf0e9;
+  --primary: var(--accent);
+  --primary-foreground: #19210f;
+  --ring: var(--accent);
+  color: var(--foreground);
+  background: var(--canvas);
+}
+body {
+  min-width: 360px;
+  background: var(--canvas);
+}
+::selection {
+  color: #101710;
+  background: var(--accent);
+}
+h1,
+h2,
+h3 {
+  color: #f3f4ee;
+  text-wrap: balance;
+}
+h1 {
+  font-weight: 650;
+  letter-spacing: -1.6px;
+}
+h2,
+h3,
+strong {
+  font-weight: 600;
+}
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+svg[stroke-width="0"] {
+  stroke-width: 0;
+}
+button:active:not(:disabled) {
+  transform: translateY(1px);
+}
+:is(button, a, input, select, textarea, summary):focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
+input,
+select,
+textarea {
+  color-scheme: dark;
+}
+select option {
+  background: #202428;
+  color: #f3f4ee;
+}
+.brand {
+  color: #f4f5ee;
+  letter-spacing: -1.2px;
+}
+.brand-mark {
+  color: var(--accent);
+}
+.brand-mark svg {
+  width: 34px;
+  height: 34px;
+}
+.brand small {
+  color: #858f8b;
+  letter-spacing: 2.3px;
+}
+.sidebar .brand small {
+  font-size: 0.46rem;
+  letter-spacing: 1.3px;
+  white-space: nowrap;
+}
+.eyebrow {
+  color: var(--accent);
+  font-size: 0.7rem;
+  letter-spacing: 1.8px;
+}
+.button {
+  border-radius: 9px;
+  min-height: 44px;
+  font-weight: 600;
+}
+.primary,
+.white {
+  background: var(--accent);
+  color: #19210f;
+  box-shadow: none;
+}
+.primary:hover,
+.white:hover {
+  background: #e0ff94;
+  box-shadow: 0 0 25px #d4f57116;
+}
+.secondary {
+  background: #252a2b;
+  color: #e1e6dc;
+  border-color: #3a4241;
+  box-shadow: none;
+}
+.secondary:hover {
+  background: #303735;
+  border-color: #737d64;
+}
+.text-button {
+  color: var(--accent);
+}
+.icon-button:hover {
+  background: #2e3533;
+  color: var(--accent);
+}
+.public-portal {
+  background: var(--canvas);
+}
+
+/* The public lobby has two tasks: find an agency and discover the catalogue. */
+.gaming-showcase-frame {
+  border-radius: 20px;
+  min-width: 0;
+}
+.gaming-showcase {
+  position: relative;
+  border: 1px solid #ffffff14;
+  isolation: isolate;
+  overflow: hidden;
+  border-radius: 19px;
+  min-height: 455px;
+  color: #fff;
+  background: #171d14;
+}
+.showcase-art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 70% 45%;
+  z-index: -2;
+  animation: world-reveal 0.7s ease-out both;
+}
+.showcase-shade {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    linear-gradient(0deg, #0c130d 0%, #0b120cc2 20%, #10170a10 76%),
+    linear-gradient(90deg, #090f0b55, transparent 70%);
+}
+.showcase-topline {
+  display: flex;
+  justify-content: space-between;
+  padding: 22px 25px;
+  color: #f3edcc;
+  font-size: 0.63rem;
+  letter-spacing: 1.7px;
+}
+.showcase-topline > span:first-child {
+  display: flex;
+  gap: 7px;
+  align-items: center;
+  font-weight: 650;
+}
+.showcase-topline > span:last-child {
+  color: #f7efd6b3;
+}
+.showcase-caption {
+  position: absolute;
+  inset: auto 27px 98px;
+}
+.showcase-caption h2 {
+  font-size: clamp(2rem, 3.2vw, 3.05rem);
+  letter-spacing: -1.5px;
+  font-weight: 650;
+  margin: 9px 0 4px;
+  color: #fffef2;
+  line-height: 1.1;
+}
+.gaming-cta {
+  display: inline-flex;
+  gap: 8px;
+  color: #1e2a0b;
+  min-height: 43px;
+  padding: 10px 18px;
+  font-size: 0.8rem;
+  font-weight: 650;
+  margin-top: 18px;
+}
+.gaming-cta:hover {
+  box-shadow: 0 0 28px #c9ed5440;
+}
+.showcase-worlds {
+  position: absolute;
+  inset: auto 22px 19px;
+  display: flex;
+  gap: 9px;
+}
+.world-preview {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+  height: 57px;
+  padding: 0;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid #d8edba30;
+  background: #111c13;
+  opacity: 0.65;
+}
+.world-preview img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s;
+}
+.world-preview span {
+  position: absolute;
+  inset: auto 0 0;
+  color: #fff;
+  font-size: 0.6rem;
+  padding: 16px 5px 6px;
+  background: linear-gradient(transparent, #080d08ee);
+  white-space: normal;
+  line-height: 1.2;
+}
+.world-preview:hover {
+  opacity: 1;
+}
+.world-preview:hover img {
+  transform: scale(1.07);
+}
+.world-preview.selected {
+  opacity: 1;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 1px #d4f57a44;
+}
+@keyframes world-reveal {
+  from {
+    opacity: 0.3;
+    transform: scale(1.035);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Agency directory: independent spaces, within the same game universe. */
+.public-catalog {
+  max-width: 1440px;
+  padding: 55px 40px;
+}
+.section-heading h2 {
+  font-size: 1.7rem;
+  color: #f1f3ea;
+  font-weight: 600;
+  margin-top: 10px;
+  letter-spacing: -0.8px;
+}
+.section-heading p {
+  color: #9ca69c;
+  font-size: 0.875rem;
+}
+.market-pagination {
+  border-color: var(--line);
+  color: var(--muted);
+}
+.market-load-error,
+.market-loading {
+  border-color: #3b4437;
+  background: #191f1b;
+  color: #afbd9e;
+}
+.public-catalog {
+  border-color: var(--line);
+}
+.public-footer {
+  color: #919d8a;
+  border-color: var(--line);
+  max-width: 1440px;
+}
+
+/* Workspace chrome: a game hub with legible operational controls. */
+.app-shell {
+  background: var(--canvas);
+}
+.sidebar {
+  background: #15181a;
+  border-color: var(--line);
+}
+.sidebar > .brand {
+  margin-bottom: 32px;
+}
+.workspace-switch {
+  background: #222829;
+  border-color: #394137;
+}
+.workspace-switch strong {
+  color: #e3e9d9;
+}
+.workspace-switch small {
+  color: #9caa93;
+}
+.workspace-logo {
+  color: #c3d6a0;
+  background: #303b27;
+  border-color: #4c593d;
+}
+.nav-group-title {
+  color: #7e8c80;
+  font-size: 0.65rem;
+  letter-spacing: 1.4px;
+}
+.nav-item {
+  color: #adb5af;
+  border-radius: 9px;
+  font-size: 0.85rem;
+  min-height: 43px;
+}
+.nav-item:hover {
+  background: #242c24;
+  color: #e0eccd;
+}
+.nav-item.active {
+  color: var(--accent);
+  background: #d4f57a14;
+  box-shadow: inset 0 0 0 1px #d4f57a38;
+}
+.nav-item > small,
+.nav-item.active > small {
+  background: #343f2a;
+  color: #d6e7bc;
+}
+.sidebar-help {
+  background: #1d251d;
+  border-color: #303e2b;
+}
+.sidebar-help strong {
+  color: #b7cc99;
+}
+.sidebar-help p,
+.sidebar-help button {
+  color: #97a98a;
+}
+.sidebar-profile {
+  border-color: var(--line);
+}
+.sidebar-profile strong {
+  color: #d1ddc6;
+}
+.sidebar-profile small {
+  color: #9aa98f;
+}
+.topbar {
+  background: #15181aee;
+  border-color: var(--line);
+  backdrop-filter: blur(12px);
+}
+.topbar-breadcrumb,
+.breadcrumb-home,
+.topbar-breadcrumb strong {
+  color: #c5cfc0;
+}
+.topbar-actions,
+.command-search {
+  color: #9fa99b;
+}
+.command-search kbd {
+  background: #252b25;
+  border-color: #394135;
+  color: #aab69d;
+}
+.topbar-divider {
+  background: var(--line);
+}
+.workspace-main {
+  max-width: 1660px;
+  margin: auto;
+  padding-top: 27px;
+}
+.workspace-tag,
+.environment-label,
+.date-label {
+  color: #a0ad95;
+}
+.workspace-context {
+  border-color: var(--line);
+}
+.workspace-tag {
+  font-size: 0.68rem;
+}
+.page-heading {
+  margin-bottom: 26px;
+}
+.page-heading h1 {
+  font-size: clamp(1.7rem, 2.6vw, 2.5rem);
+  font-weight: 620;
+  line-height: 1.15;
+}
+.page-heading p {
+  color: #a4afa0;
+  font-size: 0.875rem;
+}
+.page-heading .eyebrow {
+  color: #9ab577;
+  margin-bottom: 10px;
+}
+.dashboard-lobby {
+  grid-template-columns: minmax(0, 2.1fr) minmax(260px, 1fr);
+  gap: 23px;
+  margin-bottom: 28px;
+}
+.gaming-showcase-frame.compact .gaming-showcase {
+  min-height: 355px;
+}
+.compact .showcase-art {
+  object-position: center 45%;
+}
+.compact .showcase-caption {
+  bottom: 93px;
+}
+.compact .showcase-worlds {
+  left: auto;
+  width: 46%;
+}
+.compact .showcase-caption h2 {
+  font-size: 2.6rem;
+}
+.compact .world-preview {
+  height: 49px;
+}
+.compact .showcase-caption .gaming-cta {
+  margin-top: 14px;
+}
+.compact .showcase-shade {
+  background:
+    linear-gradient(90deg, #091209d9, transparent 90%),
+    linear-gradient(0deg, #091209f2, transparent 90%);
+}
+.panel,
+.metric-card,
+.billing-summary > div {
+  background: var(--surface);
+  border-color: var(--line);
+  box-shadow: none;
+  border-radius: 12px;
+}
+.panel-title h2,
+.section-heading h2 {
+  color: #e8eddf;
+}
+.panel-title p,
+.panel-description,
+.readiness-items small,
+.readiness-foot {
+  color: #98a690;
+}
+.readiness {
+  border-color: #35402e;
+  background: #1b211a;
+}
+.readiness-items strong {
+  color: #cdd9c1;
+}
+.readiness-items button:hover {
+  background: #293426;
+}
+.readiness-foot {
+  border-color: #34412d;
+}
+.check-circle {
+  background: #293224;
+  color: #a7b68f;
+  border-color: #556146;
+}
+.check-circle.done {
+  background: #d4f57a22;
+  color: var(--accent);
+  border-color: #667d40;
+}
+.metrics-grid {
+  gap: 16px;
+}
+.metric-card {
+  padding: 20px;
+  border-color: #303733;
+}
+.metric-card:hover {
+  background: #222a21;
+  border-color: #6e8050;
+}
+.metric-top {
+  color: #adb7a6;
+  font-size: 0.8rem;
+}
+.metric-card > strong {
+  color: #f1f4e9;
+  font-size: 2.15rem;
+  font-variant-numeric: tabular-nums;
+}
+.metric-card > strong span {
+  color: #f1f4e9;
+}
+.metric-note {
+  color: #96a28d;
+  font-size: 0.75rem;
+}
+.metric-icon {
+  border-radius: 9px;
+}
+.blue,
+.teal,
+.activity-icon,
+.settings-icon {
+  background: #2b3929;
+  color: #badc98;
+}
+.violet {
+  background: #37322c;
+  color: #e6cf9c;
+}
+.orange {
+  background: #3b3025;
+  color: #e4b77b;
+}
+.catalog-section {
+  margin: 32px 0;
+}
+.gaming-dashboard .section-heading h2 {
+  font-size: 1.55rem;
+}
+.featured-games {
+  gap: 18px;
+}
+.featured-game {
+  min-height: 245px;
+  border-radius: 13px;
+  border: 1px solid #4a523a;
+}
+.featured-game:hover {
+  border-color: var(--accent);
+  box-shadow: 0 15px 35px #03080250;
+}
+.featured-game-title strong {
+  font-size: 1.25rem;
+  color: #f6f4e7;
+}
+.featured-game-title > span {
+  color: #c3c8b9;
+}
+.game-card-action {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  background: #0d150944;
+  opacity: 0;
+  transition: opacity 0.25s;
+  color: var(--accent);
+  font-size: 0.85rem;
+}
+.featured-game:hover .game-card-action,
+.featured-game:focus-visible .game-card-action {
+  opacity: 1;
+}
+.game-category {
+  background: #11190dcc;
+  color: #e7ebd9;
+  border: 1px solid #a5bc6d55;
+  backdrop-filter: blur(9px);
+  font-size: 0.65rem;
+}
+.catalog-game {
+  background: #1b201d;
+  border-color: #343d30;
+  border-radius: 12px;
+}
+.catalog-game:hover {
+  border-color: #a5bd6a;
+  box-shadow: 0 10px 30px #050a0640;
+}
+.catalog-art {
+  height: 205px;
+}
+.catalog-game h3 {
+  color: #edf2e5;
+  font-size: 1.05rem;
+}
+.catalog-game-body > p,
+.catalog-game footer {
+  color: #a1ad97;
+  border-color: #34402f;
+  font-size: 0.77rem;
+}
+.catalog-game footer > span:last-child {
+  color: #b6cc96;
+}
+.game-open {
+  background: #d4f57ae8;
+  color: #263419;
+}
+.catalog-intro {
+  background: linear-gradient(100deg, #1e2a19, #20251e);
+  border-color: #3f4d32;
+}
+.catalog-intro h2 {
+  color: #ebf1df;
+}
+.catalog-intro p {
+  color: #a3b092;
+}
+.catalog-intro .eyebrow {
+  color: var(--accent);
+}
+.catalog-tabs {
+  border-color: #353e2e;
+}
+.catalog-tabs button {
+  color: #9eab91;
+}
+.catalog-tabs button.active {
+  color: var(--accent);
+}
+.catalog-tabs button.active:after {
+  background: var(--accent);
+}
+.catalog-tabs button span,
+.catalog-tabs button.active span {
+  color: #d4e5b9;
+  background: #303b28;
+}
+.table-toolbar,
+.search-box {
+  background: transparent;
+  border-color: #3a4335;
+  color: #9eac91;
+}
+.search-box {
+  background: #202621;
+}
+.search-box input {
+  color: #e6eedd;
+}
+.search-box input::placeholder {
+  color: #93a084;
+}
+.filter-select select {
+  color: #c6d4b8;
+  background: transparent;
+}
+.filter-select {
+  background: #202621;
+  border-color: #3a4335;
+  color: #a7b796;
+}
+.view-toggle {
+  background: #20261f;
+  border-color: #3a4433;
+}
+.view-toggle button.active {
+  color: #d4f57a;
+  background: #3a482f;
+}
+.records-count {
+  color: #a0ad92;
+}
+.info-strip,
+.rights-reference,
+.registration-catalog-note {
+  background: #242d20;
+  border-color: #3b4931;
+  color: #b8c9a1;
+}
+.info-strip p,
+.rights-reference p {
+  color: #a8b995;
+}
+
+/* Operational surfaces retain status colors and clear data hierarchy. */
+table {
+  color: #b9c2b1;
+}
+thead,
+th {
+  background: #202620;
+  color: #9ba88f;
+  border-color: #36402e;
+}
+td,
+tr,
+.panel-title,
+.panel-description,
+.panel-foot {
+  border-color: var(--line);
+}
+tbody tr:hover {
+  background: #252e22;
+}
+td strong,
+.table-identity strong,
+.stack strong {
+  color: #e5ecdc;
+}
+.table-identity small,
+.stack small,
+.country,
+.pagination {
+  color: #a5b396;
+}
+.avatar {
+  color: #d7e9bb;
+  background: #303e27;
+  border-color: #4f6140;
+  border-radius: 10px;
+}
+.avatar-1 {
+  background: #3d3626;
+  color: #ead5a5;
+}
+.avatar-2 {
+  background: #283b36;
+  color: #b4d8c6;
+}
+.avatar-3 {
+  background: #3c2f36;
+  color: #e2c4d1;
+}
+.badge {
+  color: #c6cdbd;
+  background: #32392d;
+  border-color: #404a36;
+}
+.badge-active,
+.badge-published,
+.badge-approved,
+.badge-resolved,
+.badge-paid {
+  background: #233f2f;
+  color: #a4e0b8;
+}
+.badge-review,
+.badge-draft,
+.badge-high,
+.badge-pending {
+  background: #413620;
+  color: #e8ca83;
+}
+.badge-open,
+.badge-invited,
+.badge-requested,
+.badge-reserved {
+  background: #2b3d39;
+  color: #b0d5c3;
+}
+.badge-suspended,
+.badge-revoked,
+.badge-rejected,
+.badge-urgent {
+  background: #432c29;
+  color: #efa59a;
+}
+.mini-pill,
+.sample-tag {
+  background: #2b3525;
+  color: #b9cc9e;
+  border-color: #4b5b3d;
+}
+.empty-state {
+  color: #83946e;
+  background: #192017;
+  border-color: #37462c;
+  border-radius: 12px;
+}
+.empty-state h3 {
+  color: #c1cfb3;
+}
+.empty-state p {
+  color: #a2b092;
+}
+.empty-state > span {
+  background: #303d26;
+  color: #c1d9a3;
+}
+.panel-footer {
+  background: #20271e;
+  color: #a1b18e;
+  border-color: #3b4730;
+}
+.activity-row,
+.activity-row:last-child,
+.reminders > button,
+.reminder-note {
+  border-color: var(--line);
+}
+.activity-row strong,
+.reminders strong {
+  color: #cedac2;
+}
+.activity-row small,
+.reminders small,
+.reminder-note,
+.chart-caption {
+  color: #98a78a;
+}
+.chart-grid,
+.bar-column > span,
+.chart-total > span {
+  color: #8d9e7c;
+}
+.chart-total strong {
+  color: #e4edd8;
+}
+.bar {
+  background: #405333;
+}
+.bar.today,
+.chart-legend {
+  background: var(--accent);
+}
+.bar-chart {
+  border-color: var(--line);
+}
+.settings-card p,
+.settings-card dt,
+.settings-card dd,
+.brand-card p {
+  color: #a7b39a;
+}
+.settings-card dl > div,
+.coverage-list > div,
+.state-breakdown > div,
+.category-bar {
+  border-color: var(--line);
+}
+.settings-card dd,
+.coverage-list strong,
+.state-breakdown strong {
+  color: #dbe6cd;
+}
+.agency-process,
+.compliance-banner {
+  background: #20281c;
+  border-color: #3a4a2f;
+}
+.agency-process p,
+.compliance-banner p {
+  color: #a4b594;
+}
+.agency-process h3 {
+  color: var(--accent);
+}
+.agency-process > div > span {
+  color: #c9d6b8;
+}
+.agency-process b {
+  border-color: #4d6339;
+  background: #2a3624;
+  color: var(--accent);
+}
+.billing-summary strong {
+  color: #e1eacb;
+}
+.ticket-list > button,
+.ticket-list > button.active {
+  border-color: var(--line);
+}
+.ticket-list > button.active {
+  background: #28331f;
+}
+.ticket-list h3,
+.messages strong {
+  color: #d9e5c8;
+}
+.ticket-list p,
+.ticket-list small,
+.ticket-list footer,
+.messages small {
+  color: #a1b08f;
+}
+.messages p {
+  background: #262f22;
+  color: #ccd8be;
+  border-color: #3e4c33;
+}
+.event-name,
+.audit-detail {
+  color: #adbfa0;
+}
+.workspace-footer {
+  color: #909e85;
+  border-color: var(--line);
+}
+
+/* Forms, account switching and inspection keep the same visual language. */
+.modal,
+.notification-popover,
+.command-dialog,
+.account-menu-content {
+  background: #1c221c;
+  color: #e3ecd7;
+  border-color: #49583b;
+  box-shadow: 0 30px 100px #0008;
+}
+.modal::backdrop {
+  background: #050a08b8;
+  backdrop-filter: blur(9px);
+}
+.modal-heading,
+.modal-actions,
+.auth-trust {
+  border-color: #38432e;
+}
+.modal-heading h2 {
+  color: #edf3e3;
+}
+.modal-heading p,
+.field small {
+  color: #aab99a;
+}
+.field > span,
+.auth-form .field > span {
+  color: #c4d1b5;
+}
+.field input,
+.field textarea,
+.field select,
+.auth-form .field input {
+  background: #141b14;
+  border-color: #45563a;
+  color: #e4efd7;
+}
+.field input::placeholder,
+.field textarea::placeholder,
+.auth-form .field input::placeholder {
+  color: #8c9e7a;
+}
+.field input:focus,
+.field textarea:focus,
+.field select:focus {
+  border-color: var(--accent);
+}
+.form-error {
+  color: #ffb7a9;
+  border-color: #754b40;
+  background: #482d254d;
+}
+.scope-inspection {
+  color: #e5ddb2;
+  background: #29291e;
+  border-color: #55533a;
+}
+.scope-inspection p {
+  color: #bcb896;
+}
+.scope-inspection .button {
+  color: #e3ddbb;
+  border-color: #686344;
+  background: #373527;
+}
+.agency-onboarding-note {
+  background: #242e1f;
+  border-color: #465b32;
+  color: #bdd799;
+}
+.agency-onboarding-note strong {
+  color: #e1efc7;
+}
+.agency-onboarding-note p {
+  color: #aabc98;
+}
+.account-menu > summary strong {
+  color: #c6d4b6;
+}
+.account-menu > summary small {
+  color: #98ab86;
+  font-size: 0.65rem;
+}
+.account-menu-content > strong {
+  color: #e5edda;
+}
+.account-menu-content > span,
+.account-menu-content > small {
+  color: #a6b696;
+}
+.account-menu-content > button {
+  color: #ccdaba;
+  border-color: #39462e;
+}
+.account-menu-content > button:hover {
+  background: #303e25;
+}
+.registration-section-title,
+.registration-section-title h3 {
+  color: #d1e5b1;
+}
+.registration-section-title:not(:first-child) {
+  border-color: #3a472f;
+}
+.registration-session-notice {
+  color: #aac38f;
+}
+.registration-session-notice h3,
+.registration-session-notice p strong {
+  color: #e0edcd;
+}
+.registration-session-notice p,
+.registration-catalog-note {
+  color: #aebe9c;
+}
+.agency-profile-facts {
+  background: #242c20;
+  border-color: #435137;
+}
+.agency-profile-facts span,
+.agency-profile-note p {
+  color: #a4b594;
+}
+.agency-profile-facts strong,
+.agency-profile-heading h3,
+.agency-profile .section-heading h3 {
+  color: #dfebd1;
+}
+.agency-profile-heading p {
+  color: #b1c19f;
+}
+.agency-inline-example {
+  color: #b1c19f;
+  border-color: #536642;
+}
+.agency-profile-games > button {
+  background: #232d1e;
+  border-color: #435435;
+}
+.agency-profile-games > button:hover {
+  background: #303e26;
+}
+.agency-profile-games strong {
+  color: #deebca;
+}
+.agency-profile-games small {
+  color: #a5b98d;
+}
+.agency-profile-note {
+  background: #26321e;
+  color: #c2d9a5;
+}
+.invite-result code {
+  background: #141d12;
+  color: #c4df9e;
+  border-color: #4c6039;
+}
+.game-detail-content h3,
+.game-facts strong,
+.version-row strong,
+.rights-reference strong {
+  color: #d4e5c0;
+}
+.game-description,
+.game-facts > div > span,
+.version-row small,
+.version-row code,
+.symbol-list small {
+  color: #aabc96;
+}
+.game-facts > div,
+.detail-tabs,
+.version-row {
+  border-color: #3d4c32;
+}
+.symbol-list > span {
+  background: #27331f;
+  border-color: #425334;
+}
+.chart-bars {
+  background: repeating-linear-gradient(
+    0deg,
+    transparent,
+    transparent 57px,
+    #343d30 58px,
+    #343d30 59px
+  );
+}
+.category-bar > div {
+  background: #303a29;
+}
+.command-panel > button {
+  color: #d6e5c2;
+  border-color: #3c4b30;
+}
+.command-panel > button:hover {
+  background: #2d3b22;
+}
+.command-panel small,
+.help-steps p {
+  color: #a7bc91;
+}
+.help-steps > button {
+  border-color: #3c4b30;
+}
+.help-steps > button > span {
+  background: #2e3d23;
+  color: #c4df9e;
+}
+.help-steps h3 {
+  color: #d7e9bf;
+}
+.detail-tabs button {
+  color: #b2c49a;
+}
+.detail-tabs button.active {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+.demo-controls > span,
+.demo-disclaimer {
+  color: #a6b993;
+}
+
+/* The sign-in screen uses full-bleed game art rather than a corporate split. */
+.auth-layout {
+  background: #121713;
+  grid-template-columns: 1.15fr 1fr;
+}
+.auth-story {
+  background: #141d12;
+  min-height: 100dvh;
+}
+.auth-story::before {
+  inset: 0;
+  width: auto;
+  height: auto;
+  background:
+    linear-gradient(0deg, #091308e8, #0b16099c 55%, #0b12088a),
+    url("/brand/casino-cartas.png") center 25% / cover;
+}
+.auth-story .brand-mark {
+  color: var(--accent);
+}
+.auth-story .brand small {
+  color: #b0c398;
+}
+.auth-story-content {
+  margin-top: auto;
+  padding-top: 85px;
+}
+.auth-story-content .eyebrow {
+  color: #c0dd9b;
+  font-size: 0.68rem;
+}
+.auth-story-content h1 {
+  font-size: clamp(2.8rem, 4.6vw, 4.8rem);
+  font-weight: 650;
+  letter-spacing: -2.5px;
+}
+.auth-story-content h1 em {
+  color: var(--accent);
+  font-style: normal;
+}
+.auth-story-content > p {
+  color: #c1cfb2;
+  font-size: 1rem;
+  max-width: 390px;
+}
+.auth-stats {
+  color: #adbd9c;
+  margin-bottom: 50px;
+}
+.auth-stats strong {
+  color: #e9f2db;
+}
+.auth-stats > span {
+  border-color: #a7bd7e33;
+}
+.auth-art {
+  display: none;
+}
+.auth-story > footer {
+  color: #a3b58d;
+}
+.auth-panel {
+  background: #141a15;
+}
+.auth-top,
+.auth-footer {
+  color: #94a584;
+}
+.auth-icon {
+  background: #2b3922;
+  color: var(--accent);
+  border-color: #4a5b35;
+}
+.auth-form h2 {
+  color: #eef3e6;
+  font-weight: 600;
+}
+.auth-form > p,
+.auth-trust {
+  color: #aabb97;
+}
+.auth-form > .eyebrow {
+  color: #abc986;
+}
+.public-entry {
+  color: #c9e8a0;
+}
+.notification-popover strong {
+  color: #dceacb;
+}
+.notification-popover small {
+  color: #a7bd91;
+}
+.notification-popover button {
+  border-color: #3c4b30;
+}
+.toast {
+  background: #2a3821;
+  color: #e6f4d2;
+  border-color: #73964e;
+}
+
+@media (min-width: 1700px) {
+  .gaming-showcase {
+    min-height: 490px;
+  }
+}
+@media (max-width: 1150px) {
+  .gaming-showcase {
+    min-height: 435px;
+  }
+  .dashboard-lobby {
+    grid-template-columns: 1fr;
+  }
+  .dashboard-lobby .readiness {
+    display: none;
+  }
+  .compact .showcase-worlds {
+    width: 42%;
+  }
+}
+@media (max-width: 800px) {
+  .gaming-showcase {
+    min-height: 420px;
+  }
+  .public-catalog {
+    padding: 38px 24px;
+  }
+  .section-heading h2 {
+    font-size: 1.5rem;
+  }
+  .auth-layout {
+    grid-template-columns: 1fr;
+  }
+  .auth-story {
+    display: none;
+  }
+  .auth-panel {
+    min-height: 100dvh;
+  }
+  .auth-form {
+    padding-block: 35px;
+  }
+  .auth-panel::before {
+    content: "";
+    display: block;
+    height: 160px;
+    border-radius: 12px;
+    margin-top: 15px;
+    background:
+      linear-gradient(0deg, #141a1566, transparent),
+      url("/brand/casino-cartas.png") center 29% / cover;
+  }
+}
+@media (max-width: 600px) {
+  .gaming-showcase {
+    min-height: 400px;
+  }
+  .showcase-caption {
+    left: 21px;
+    right: 21px;
+  }
+  .showcase-caption h2 {
+    font-size: 2.25rem;
+  }
+  .showcase-topline {
+    padding-inline: 21px;
+  }
+  .public-catalog {
+    padding: 35px 20px;
+  }
+  .workspace-main {
+    padding: 24px 18px;
+  }
+  .page-heading h1 {
+    font-size: 1.9rem;
+  }
+  .gaming-showcase-frame.compact .gaming-showcase {
+    min-height: 365px;
+  }
+  .compact .showcase-worlds {
+    width: auto;
+    left: 20px;
+  }
+  .compact .showcase-caption h2 {
+    font-size: 2rem;
+  }
+  .compact .showcase-caption {
+    bottom: 91px;
+  }
+  .compact .showcase-topline > span:last-child {
+    display: none;
+  }
+  .metrics-grid {
+    gap: 11px;
+  }
+  .metric-card {
+    padding: 15px;
+  }
+  .metric-top {
+    font-size: 0.75rem;
+  }
+  .metric-note {
+    font-size: 0.68rem;
+  }
+  .metric-icon {
+    width: 30px;
+    height: 30px;
+  }
+  .featured-games {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+  .featured-game {
+    min-height: 210px;
+  }
+  .featured-game-title {
+    padding: 13px;
+  }
+  .featured-game-title strong {
+    font-size: 1rem;
+  }
+  .featured-game-title > span {
+    font-size: 0.65rem;
+  }
+  .catalog-art {
+    height: 170px;
+  }
+  .catalog-game-body {
+    padding: 14px;
+  }
+  .gaming-dashboard .section-heading {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+  .scope-inspection .button {
+    white-space: normal;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation: none !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+@keyframes shimmer-slide {
+  to {
+    transform: translate(calc(100cqw - 100%), 0);
+  }
+}
+@keyframes spin-around {
+  0% {
+    transform: translateZ(0) rotate(0);
+  }
+  100% {
+    transform: translateZ(0) rotate(360deg);
+  }
+}

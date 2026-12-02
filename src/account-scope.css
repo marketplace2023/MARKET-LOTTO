@@ -1,0 +1,266 @@
+.scope-inspection {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 22px;
+  border: 1px solid #d7e5fc;
+  background: #edf4ff;
+  border-radius: 9px;
+  padding: 19px 21px;
+  margin: 0 0 25px;
+  color: #3b65a1;
+}
+.scope-inspection strong {
+  font-size: 0.84rem;
+  font-weight: 550;
+}
+.scope-inspection p {
+  font-size: 0.72rem;
+  line-height: 1.7;
+  color: #7a95bb;
+  margin-top: 6px;
+}
+.scope-inspection .button {
+  font-size: 0.74rem;
+  flex-shrink: 0;
+  min-height: 38px;
+  border-color: #cfddf3;
+  color: #4979be;
+}
+.agency-onboarding-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  border: 1px solid #e0ebf9;
+  background: #f1f6fd;
+  border-radius: 9px;
+  padding: 19px 21px;
+  margin-bottom: 24px;
+  color: #7d9fcf;
+}
+.agency-onboarding-note strong {
+  font-size: 0.84rem;
+  color: #6484ae;
+}
+.agency-onboarding-note p {
+  font-size: 0.74rem;
+  line-height: 1.8;
+  color: #8ba1bf;
+  margin-top: 5px;
+}
+.account-menu {
+  position: relative;
+}
+.account-menu > summary {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  cursor: pointer;
+  padding: 3px;
+  border-radius: 7px;
+}
+.account-menu > summary::-webkit-details-marker {
+  display: none;
+}
+.account-menu > summary > span:nth-child(2) {
+  max-width: 155px;
+  overflow: hidden;
+}
+.account-menu > summary strong {
+  display: block;
+  font-size: 0.72rem;
+  color: #6c86a7;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.account-menu > summary small {
+  display: block;
+  font-size: 0.55rem;
+  color: #9dafc7;
+  margin-top: 3px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.account-menu > summary > svg {
+  color: #a6b9d2;
+}
+.account-menu > summary > .avatar {
+  width: 33px;
+  height: 33px;
+  border-radius: 50%;
+}
+.account-menu-content {
+  position: absolute;
+  right: 0;
+  top: 51px;
+  z-index: 60;
+  background: #fff;
+  border: 1px solid #e1eaf7;
+  border-radius: 9px;
+  box-shadow: 0 13px 40px #102c491c;
+  min-width: 275px;
+  padding: 18px;
+  text-align: left;
+}
+.account-menu-content > strong {
+  display: block;
+  font-size: 0.85rem;
+  color: #53739b;
+}
+.account-menu-content > span {
+  display: block;
+  font-size: 0.73rem;
+  color: #8da4c2;
+  margin-top: 7px;
+  overflow-wrap: anywhere;
+  max-width: 280px;
+}
+.account-menu-content > small {
+  display: block;
+  font-size: 0.65rem;
+  color: #a3b5ce;
+  margin: 7px 0 15px;
+}
+.account-menu-content > button {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  width: 100%;
+  text-align: left;
+  font-size: 0.76rem;
+  padding: 12px 3px;
+  border-top: 1px solid #edf2f9;
+  color: #7694b9;
+}
+.account-menu-content > button:hover {
+  background: #f5f8fe;
+}
+.registration-session-notice {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 17px;
+  text-align: center;
+  padding: 32px 28px;
+  color: #8ba9ce;
+}
+.registration-session-notice h3 {
+  font-size: 1.15rem;
+  color: #5a7aa2;
+}
+.registration-session-notice p {
+  font-size: 0.84rem;
+  line-height: 1.8;
+  color: #8fa5c2;
+  max-width: 490px;
+}
+.registration-session-notice p strong {
+  color: #6b8db8;
+}
+.registration-session-notice .button {
+  margin-top: 6px;
+  font-size: 0.78rem;
+}
+.registration-section-title {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #8dabd2;
+  margin: 0 0 20px;
+}
+.registration-section-title:not(:first-child) {
+  border-top: 1px solid #edf3fb;
+  padding-top: 23px;
+  margin-top: 25px;
+}
+.registration-section-title h3 {
+  font-size: 0.94rem;
+  color: #6b8db8;
+}
+.registration-catalog-note {
+  font-size: 0.72rem;
+  line-height: 1.8;
+  color: #9aafca;
+  background: #f5f8fe;
+  border: 1px solid #e7effa;
+  border-radius: 6px;
+  padding: 13px 15px;
+  margin-top: 23px;
+}
+.workspace-switch > select:focus-visible {
+  outline: 3px solid #93b6ff;
+  outline-offset: 2px;
+  opacity: 0.2;
+}
+@media (max-width: 1100px) {
+  .account-menu > summary > span:nth-child(2) {
+    display: none;
+  }
+  .scope-inspection {
+    align-items: flex-start;
+    gap: 15px;
+  }
+  .scope-inspection p {
+    font-size: 0.69rem;
+  }
+  .scope-inspection .button {
+    font-size: 0.66rem;
+  }
+}
+@media (max-width: 760px) {
+  .scope-inspection {
+    flex-direction: column;
+    gap: 15px;
+    padding: 17px;
+  }
+  .scope-inspection strong {
+    font-size: 0.81rem;
+  }
+  .scope-inspection p {
+    font-size: 0.7rem;
+  }
+  .scope-inspection .button {
+    font-size: 0.7rem;
+  }
+  .agency-onboarding-note {
+    padding: 17px;
+    gap: 10px;
+  }
+  .agency-onboarding-note p {
+    font-size: 0.7rem;
+  }
+  .account-menu > summary > .avatar {
+    width: 29px;
+    height: 29px;
+  }
+  .account-menu > summary > svg {
+    display: none;
+  }
+  .account-menu-content {
+    min-width: 270px;
+    top: 43px;
+    padding: 18px;
+  }
+  .registration-session-notice {
+    padding: 27px 21px;
+  }
+  .registration-session-notice h3 {
+    font-size: 1.05rem;
+  }
+  .registration-session-notice p {
+    font-size: 0.78rem;
+  }
+  .registration-session-notice .button {
+    font-size: 0.67rem;
+    padding: 10px 12px;
+  }
+  .registration-section-title h3 {
+    font-size: 0.88rem;
+  }
+  .registration-catalog-note {
+    font-size: 0.68rem;
+  }
+}

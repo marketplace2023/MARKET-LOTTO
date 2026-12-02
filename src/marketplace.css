@@ -1,0 +1,238 @@
+.market-mobile-break {
+  display: none;
+}
+.market-loading,
+.market-load-error {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  padding: 65px 20px;
+  color: #8da7ca;
+  font-size: 0.82rem;
+  border: 1px solid #edf2f9;
+  border-radius: 8px;
+  min-height: 200px;
+}
+.market-load-error {
+  flex-direction: column;
+}
+.market-load-error p {
+  font-size: 0.8rem;
+  color: #b77985;
+}
+.market-load-error .button {
+  font-size: 0.74rem;
+}
+.agency-profile {
+  padding: 28px;
+}
+.agency-profile-heading {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 28px;
+}
+.agency-profile-logo {
+  display: grid;
+  place-items: center;
+  width: 83px;
+  height: 83px;
+  border-radius: 16px;
+  color: white;
+  flex-shrink: 0;
+  font-size: 1.7rem;
+  letter-spacing: -0.5px;
+}
+.agency-profile-heading h3 {
+  font-size: 1.6rem;
+  letter-spacing: -0.6px;
+  color: #45658e;
+  margin: 9px 0 7px;
+}
+.agency-profile-heading p {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #8aa2c1;
+  font-size: 0.75rem;
+}
+.agency-inline-example {
+  font-size: 0.56rem;
+  color: #a2b3cc;
+  border: 1px solid #e7effa;
+  padding: 2px 6px;
+  border-radius: 4px;
+  margin-left: 8px;
+}
+.agency-profile-facts {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 15px;
+  padding: 20px;
+  border: 1px solid #e4edf9;
+  border-radius: 8px;
+  background: #f9fbff;
+  margin-bottom: 29px;
+}
+.agency-profile-facts span {
+  display: block;
+  font-size: 0.64rem;
+  color: #9fb3cf;
+  margin-bottom: 8px;
+}
+.agency-profile-facts strong {
+  display: block;
+  font-size: 0.77rem;
+  color: #6f8db4;
+  overflow-wrap: anywhere;
+  font-weight: 500;
+}
+.agency-profile .section-heading h3 {
+  font-size: 1rem;
+  color: #6888b2;
+}
+.agency-profile .section-heading p {
+  font-size: 0.72rem;
+}
+.agency-profile-games {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 13px;
+}
+.agency-profile-games > button {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border: 1px solid #e3edf9;
+  border-radius: 7px;
+  padding: 10px;
+  text-align: left;
+  background: #fff;
+}
+.agency-profile-games > button:hover {
+  background: #f5f9ff;
+}
+.agency-profile-games img {
+  width: 65px;
+  height: 55px;
+  border-radius: 5px;
+  object-fit: cover;
+}
+.agency-profile-games > button > span {
+  flex: 1;
+  min-width: 0;
+}
+.agency-profile-games strong {
+  display: block;
+  font-size: 0.77rem;
+  color: #6b8bb7;
+}
+.agency-profile-games small {
+  display: block;
+  font-size: 0.62rem;
+  color: #a6bcda;
+  margin-top: 5px;
+}
+.agency-profile-games > button > svg {
+  color: #a1bada;
+  margin-right: 5px;
+}
+.agency-profile-note {
+  display: flex;
+  gap: 9px;
+  align-items: flex-start;
+  margin-top: 23px;
+  padding: 15px;
+  background: #f5f8fe;
+  border-radius: 6px;
+  color: #98b0d2;
+}
+.agency-profile-note p {
+  font-size: 0.69rem;
+  line-height: 1.7;
+  color: #93a9c6;
+}
+.agency-profile-note svg {
+  margin-top: 2px;
+}
+.public-catalog {
+  border-top: 1px solid #edf2f9;
+  max-width: 1340px;
+  padding-top: 43px;
+}
+.public-catalog > .section-heading h2 {
+  font-size: 1.6rem;
+}
+.agency-profile-facts span,
+.agency-profile-facts strong,
+.agency-profile-note p {
+  color: #7a93b4;
+}
+@media (min-width: 1700px) {
+  .public-catalog {
+    max-width: 1500px;
+  }
+}
+@media (max-width: 760px) {
+  .market-mobile-break {
+    display: block;
+  }
+  .market-loading,
+  .market-load-error {
+    font-size: 0.76rem;
+    padding: 50px 20px;
+  }
+  .agency-profile {
+    padding: 22px;
+  }
+  .agency-profile-heading {
+    gap: 14px;
+    align-items: flex-start;
+  }
+  .agency-profile-logo {
+    width: 64px;
+    height: 64px;
+    font-size: 1.35rem;
+    border-radius: 12px;
+    margin-top: 5px;
+  }
+  .agency-profile-heading h3 {
+    font-size: 1.3rem;
+    line-height: 1.3;
+  }
+  .agency-profile-heading .badge {
+    font-size: 0.62rem;
+  }
+  .agency-profile-heading p {
+    font-size: 0.69rem;
+    flex-wrap: wrap;
+  }
+  .agency-profile-facts {
+    grid-template-columns: 1fr;
+    gap: 19px;
+    padding: 18px;
+  }
+  .agency-profile-facts span {
+    font-size: 0.65rem;
+    margin-bottom: 5px;
+  }
+  .agency-profile-facts strong {
+    font-size: 0.8rem;
+  }
+  .agency-profile-games {
+    grid-template-columns: 1fr;
+  }
+  .agency-profile-note p {
+    font-size: 0.65rem;
+  }
+  .agency-profile > .empty-state {
+    padding: 35px 14px;
+  }
+  .public-catalog {
+    padding: 31px 22px 35px;
+  }
+  .public-catalog > .section-heading h2 {
+    font-size: 1.4rem;
+  }
+}

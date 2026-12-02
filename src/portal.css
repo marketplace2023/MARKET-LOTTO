@@ -1,0 +1,126 @@
+/* Landing header buttons are links now; keep their contrast. */
+.public-footer a {
+  color: inherit;
+}
+.public-footer a:hover {
+  color: var(--accent);
+  text-decoration: underline;
+}
+.public-game-detail a.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Sign-in: portal identity, back link and the switch to the other space. */
+.auth-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: inherit;
+  font-size: 0.75rem;
+}
+.auth-back:hover {
+  color: var(--accent);
+}
+.portal-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 11px;
+  border-radius: 999px;
+  border: 1px solid color-mix(in srgb, var(--accent) 40%, transparent);
+  background: color-mix(in srgb, var(--accent) 10%, transparent);
+  color: var(--accent);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}
+.auth-switch {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  margin-top: 22px;
+  font-size: 0.8rem;
+  color: #b4c0aa;
+  text-align: center;
+}
+.auth-switch a {
+  color: var(--accent);
+  font-weight: 600;
+}
+.auth-switch a:hover {
+  text-decoration: underline;
+}
+.auth-switch .auth-switch-minor {
+  color: #8f9c86;
+  font-weight: 500;
+  font-size: 0.72rem;
+}
+
+/* Operator console: assigning games to one agency. */
+.game-picker {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  gap: 10px;
+  max-height: min(56vh, 520px);
+  overflow-y: auto;
+  padding: 2px;
+}
+.game-pick {
+  position: relative;
+  display: grid;
+  grid-template-rows: 96px auto;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--surface-raised);
+  cursor: pointer;
+  transition:
+    border-color 0.15s,
+    box-shadow 0.15s;
+}
+.game-pick:hover {
+  border-color: color-mix(in srgb, var(--accent) 55%, var(--line));
+}
+.game-pick:has(input:checked) {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 1px var(--accent);
+}
+.game-pick input {
+  position: absolute;
+  z-index: 1;
+  top: 10px;
+  left: 10px;
+  width: 18px;
+  height: 18px;
+  accent-color: var(--accent);
+}
+.game-pick img {
+  width: 100%;
+  height: 96px;
+  object-fit: cover;
+}
+.game-pick > span {
+  display: grid;
+  gap: 2px;
+  padding: 10px 12px 12px;
+}
+.game-pick strong {
+  font-size: 0.9rem;
+}
+.game-pick small {
+  color: var(--muted);
+  font-size: 0.75rem;
+}
+.row-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 6px;
+}
+.modal-actions > .muted {
+  margin-right: auto;
+  font-size: 0.85rem;
+}

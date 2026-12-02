@@ -1,0 +1,14 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "overused-font",
+        "value": "geist",
+        "createdAt": "2026-12-01T19:49:39.188Z",
+        "reason": "UI text face across admin and agency consoles; display voice is Big Shoulders Display (landing)"
+      }
+    ]
+  }
+}

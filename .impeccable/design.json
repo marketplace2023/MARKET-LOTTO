@@ -1,0 +1,255 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-01T21:00:00Z",
+  "title": "Design System: Market Lotto",
+  "extensions": {
+    "colorMeta": {
+      "selva-950": {
+        "role": "neutral",
+        "displayName": "Jungle Night",
+        "canonical": "#071f17",
+        "tonalRamp": [
+          "#030d09",
+          "#071f17",
+          "#0b2c21",
+          "#0f3d2e",
+          "#155c43",
+          "#1b7a58",
+          "#5fa98a",
+          "#cfe6db"
+        ]
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "Felt Surface",
+        "canonical": "#0e2a20",
+        "tonalRamp": [
+          "#05120d",
+          "#0a1f17",
+          "#0e2a20",
+          "#14392c",
+          "#1d4a37",
+          "#3c7a60",
+          "#8fbca8",
+          "#dcece4"
+        ]
+      },
+      "lima-500": {
+        "role": "primary",
+        "displayName": "Lime Action Light",
+        "canonical": "#6fd12a",
+        "tonalRamp": [
+          "#1e3d08",
+          "#2f6110",
+          "#52ad16",
+          "#6fd12a",
+          "#8ee53f",
+          "#aef078",
+          "#cdf6ad",
+          "#ecfce0"
+        ]
+      },
+      "oro-400": {
+        "role": "secondary",
+        "displayName": "House Gold",
+        "canonical": "#f4c94f",
+        "tonalRamp": [
+          "#4a3708",
+          "#7a5a0d",
+          "#b8871a",
+          "#e8b021",
+          "#f4c94f",
+          "#f8dd8a",
+          "#fbeab8",
+          "#fef7e6"
+        ]
+      },
+      "rojo": {
+        "role": "tertiary",
+        "displayName": "Ribbon Red",
+        "canonical": "#d7262e",
+        "tonalRamp": [
+          "#3d0a0d",
+          "#6b1216",
+          "#a01b21",
+          "#d7262e",
+          "#e65258",
+          "#ef8a8e",
+          "#f6c1c3",
+          "#fdeced"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Hero headline only; italic 800 uppercase."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section titles."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Agency names and the current world name."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Descriptions and intros, max 58ch."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Filters, pills, trust row, meta."
+      },
+      "signature": {
+        "displayName": "Signature",
+        "purpose": "Footer tagline only."
+      },
+      "mono": {
+        "displayName": "Mono",
+        "purpose": "Machine data only: SHA-256 checksums and invitation links in the consoles."
+      },
+      "display-page": {
+        "displayName": "Display page",
+        "purpose": "Big line on registration, agency sign-in and the agencies door."
+      }
+    },
+    "shadows": [
+      {
+        "name": "glossy-button",
+        "value": "inset 0 1px 0 #ffffff59, 0 6px 18px #00000059",
+        "purpose": "Primary buttons and the active pill."
+      },
+      {
+        "name": "lifted-card",
+        "value": "0 14px 30px #00000066",
+        "purpose": "Game card hover with a 3px rise."
+      },
+      {
+        "name": "ribbon",
+        "value": "0 10px 24px #0000008c",
+        "purpose": "The studio ribbon over hero art."
+      },
+      {
+        "name": "card-elevated",
+        "value": "0 30px 60px #00000066",
+        "purpose": "The registration form card resting on the green ground."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Hover lifts, arrow nudges and the hero art settling in."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "phone",
+        "value": "640px"
+      },
+      {
+        "name": "tablet",
+        "value": "900px"
+      },
+      {
+        "name": "ribbon",
+        "value": "1080px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The lime house button for the one main action of a decision.",
+      "html": "<button class=\"ds-btn-primary\">Registrar agencia</button>",
+      "css": ".ds-btn-primary { min-height: 46px; padding: 0 22px; border: 0; border-radius: 10px; background: linear-gradient(180deg, #8ee53f, #52ad16); color: #071f17; font-weight: 700; box-shadow: inset 0 1px 0 #ffffff59, 0 6px 18px #00000059; cursor: pointer; transition: filter .2s; } .ds-btn-primary:hover { filter: brightness(1.06); } .ds-btn-primary:focus-visible { outline: 2px solid #6fd12a; outline-offset: 4px; }"
+    },
+    {
+      "name": "Outline Button",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "Secondary action on green, such as Acceso agencias.",
+      "html": "<button class=\"ds-btn-outline\">Acceso agencias</button>",
+      "css": ".ds-btn-outline { min-height: 42px; padding: 0 18px; border: 1px solid #ffffffb3; border-radius: 10px; background: #0b2c21; color: #fff; font-weight: 600; cursor: pointer; } .ds-btn-outline:hover { border-color: #fff; background: #12382b; } .ds-btn-outline:focus-visible { outline: 2px solid #6fd12a; outline-offset: 4px; }"
+    },
+    {
+      "name": "Filter Pill",
+      "kind": "chip",
+      "refersTo": "chip-filter",
+      "description": "Category filter with count; the active one turns lime.",
+      "html": "<div style=\"display:flex;gap:8px;background:#0a2219;padding:12px\"><button class=\"ds-pill ds-pill-on\">Todos los juegos <small>43</small></button><button class=\"ds-pill\">Slots <small>40</small></button></div>",
+      "css": ".ds-pill { display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 0 16px; border: 1px solid #1d4a37; border-radius: 10px; background: #0b2c21; color: #dbe8df; font-weight: 600; font-size: .875rem; cursor: pointer; } .ds-pill small { color: #a4c0b1; font-size: .75rem; } .ds-pill:hover { border-color: #52ad16; } .ds-pill-on { border-color: transparent; background: linear-gradient(180deg, #8ee53f, #52ad16); color: #071f17; } .ds-pill-on small { color: #071f17; }"
+    },
+    {
+      "name": "Search Field",
+      "kind": "input",
+      "refersTo": "button-primary",
+      "description": "Hero search with the lime submit inside the field.",
+      "html": "<form class=\"ds-search\"><input placeholder=\"Nombre de la agencia o país\" aria-label=\"Buscar agencias\"><button>Buscar agencias</button></form>",
+      "css": ".ds-search { display: flex; gap: 10px; max-width: 520px; padding: 6px 6px 6px 16px; border: 1px solid #ffffff38; border-radius: 12px; background: #0b2c21; } .ds-search:focus-within { border-color: #8ee53f; box-shadow: 0 0 0 3px #8ee53f33; } .ds-search input { flex: 1; border: 0; outline: 0; background: transparent; color: #fff; font-size: 1rem; } .ds-search button { min-height: 44px; padding: 0 20px; border: 0; border-radius: 10px; background: linear-gradient(180deg, #8ee53f, #52ad16); color: #071f17; font-weight: 700; }"
+    },
+    {
+      "name": "Demo Strip",
+      "kind": "custom",
+      "refersTo": "demo-strip",
+      "description": "Gold strip under the header stating it is a demonstration without real money.",
+      "html": "<p class=\"ds-demo\">Plataforma de demostración · Sin dinero real</p>",
+      "css": ".ds-demo { margin: 0; padding: 6px 16px; background: #f4c94f; color: #071f17; font-size: .8125rem; font-weight: 700; text-align: center; }"
+    },
+    {
+      "name": "Studio Ribbon",
+      "kind": "custom",
+      "description": "The one red mark: a tilted ribbon naming the studio over hero art.",
+      "html": "<p class=\"ds-ribbon\">VLT Originals<small>43 juegos en la casa</small></p>",
+      "css": ".ds-ribbon { display: inline-grid; justify-items: end; gap: 4px; margin: 16px; padding: 10px 22px 12px; border: 2px solid #ffffffd9; border-radius: 8px; background: #d7262e; color: #fff; font: italic 800 1.9rem/1 'Barlow Condensed', 'Arial Narrow', sans-serif; text-transform: uppercase; transform: rotate(-3deg); box-shadow: 0 10px 24px #0000008c; } .ds-ribbon small { font-size: 1rem; font-weight: 700; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "La casa de juego de la selva",
+    "overview": "The public site is a Latin American betting house at night: deep jungle green underfoot, lime light on every action, gold and red reserved for the house's own marks, and the studio's game art filling the frame. It follows the house style the owner already runs in Lotería Mérida (FortunaBet), so the platform and its sister products read as one family. The art carries the page. Interface sits on solid green surfaces and gets out of the way; headlines are loud, condensed and italic; body text stays calm and readable. The admin and agency consoles keep their own working system and are not governed by this file beyond the shared brand mark.",
+    "keyCharacteristics": [
+      "Jungle-green ground with a vertical deepening, never a neutral charcoal.",
+      "Barlow Condensed italic 800 uppercase for every display line.",
+      "Lime gradient buttons with a glossy top highlight; one lime action per decision.",
+      "Yellow demo strip under the header on every public page.",
+      "Game art at full bleed; interface never boxes the hero art."
+    ],
+    "rules": [
+      {
+        "name": "The One Red Rule",
+        "body": "Red appears once per page, on the studio ribbon. Errors and alerts use the shared form-error style, not the ribbon red.",
+        "section": "colors"
+      },
+      {
+        "name": "The Lime Means Go Rule",
+        "body": "Lime is for actions and the current selection only; never for decoration or body text.",
+        "section": "colors"
+      },
+      {
+        "name": "The No Kicker Rule",
+        "body": "No small tracked label sits above a heading; the condensed headline speaks alone.",
+        "section": "typography"
+      },
+      {
+        "name": "The No Glow Rule",
+        "body": "Lime and gold never cast coloured halos; depth is always a dark, offset shadow.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do set display lines in Barlow Condensed italic 800 uppercase.",
+      "Do keep the yellow demo strip under the header on public pages.",
+      "Do let game art run full bleed in heroes and doors, with a green veil only behind the text column.",
+      "Do label sample data (\"Ejemplo\") in house gold."
+    ],
+    "donts": [
+      "Don't add eyebrows or kickers above headings.",
+      "Don't give buttons or chips coloured glows; use the neutral glossy shadow.",
+      "Don't use the ribbon red for anything but the studio label.",
+      "Don't drop text below 0.75rem."
+    ]
+  }
+}
