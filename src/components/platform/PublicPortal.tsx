@@ -1,5 +1,11 @@
 import { useEffect, useState } from "react";
-import { ArrowUpRight, ShieldCheck, Spade, TriangleAlert } from "lucide-react";
+import {
+  ArrowUpRight,
+  Play,
+  ShieldCheck,
+  Spade,
+  TriangleAlert,
+} from "lucide-react";
 import { api } from "@/api";
 import type { Game } from "@/types";
 import { consolePaths, marketPaths, type MarketRoute } from "@/routes";
@@ -7,6 +13,7 @@ import { spaceLink } from "@/spaces";
 import { Empty, Modal, SearchBox } from "./ui";
 import { AgencyMarketplace } from "./AgencyMarketplace";
 import { OperatorPage, PublicAgencyPage } from "./AgencyPage";
+import { GameVideo } from "./GameVideo";
 import "@/landing.css";
 
 /** The public marketplace: operators, their agencies and the catalog. No sessions here. */
@@ -170,6 +177,12 @@ export function PublicPortal({ view }: { view: MarketRoute }) {
                     >
                       {g.image && <img src={g.image} alt="" loading="lazy" />}
                       <span className="game-category">{g.category}</span>
+                      {g.video && (
+                        <span className="catalog-video-tag">
+                          <Play size={11} fill="currentColor" aria-hidden="true" />
+                          Vídeo demo
+                        </span>
+                      )}
                       <span className="lp-game-open" aria-hidden="true">
                         Ver ficha <ArrowUpRight size={16} />
                       </span>
@@ -257,11 +270,14 @@ export function PublicPortal({ view }: { view: MarketRoute }) {
         <Modal
           title={selected.title}
           subtitle="VLT Originals · Contenido publicado"
+          wide={!!selected.video}
           onClose={() => setSelected(null)}
         >
           <div className="public-game-detail">
-            {selected.image && (
-              <img src={selected.image} alt={selected.title} />
+            {selected.video ? (
+              <GameVideo game={selected} />
+            ) : (
+              selected.image && <img src={selected.image} alt={selected.title} />
             )}
             <p>{selected.description}</p>
             <span>

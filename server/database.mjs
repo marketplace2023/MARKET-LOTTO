@@ -14,6 +14,16 @@ import { fileURLToPath } from "node:url";
 export const catalog = JSON.parse(
   readFileSync(new URL("./catalog/games.json", import.meta.url), "utf8"),
 );
+// Demo videos recorded with tools/record-demos.mjs live next to the cover art.
+// Checked on read, so a video recorded while the server runs shows up at once.
+for (const game of catalog) {
+  const video = `catalog/video/${game.id}.webm`;
+  const file = new URL(`../public/${video}`, import.meta.url);
+  Object.defineProperty(game, "video", {
+    enumerable: true,
+    get: () => (existsSync(file) ? `/${video}` : null),
+  });
+}
 export const uid = () => randomUUID();
 export const now = () => new Date().toISOString();
 export const ownCatalogReference =

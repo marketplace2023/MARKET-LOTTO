@@ -87,6 +87,8 @@ export interface Game {
   tag: string;
   description: string;
   image: string | null;
+  /** Recorded gameplay demo (no audio), when one exists. */
+  video?: string | null;
   accent: string;
   background: string;
   symbols: Record<string, { g: string; n: string; t: string }>;

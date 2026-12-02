@@ -13,6 +13,7 @@ import {
 import { api } from "@/api";
 import type { Game, User } from "@/types";
 import { Modal, Badge } from "./ui";
+import { GameVideo } from "./GameVideo";
 
 interface Round {
   grid: string[][] | null;
@@ -83,6 +84,7 @@ export function GameDetails({
       <div className="detail-tabs">
         {[
           ["overview", "Información"],
+          ...(game.video ? [["video", "Vídeo demo"]] : []),
           ["versions", "Versiones y derechos"],
           ...(game.canDemo ? [["demo", "Demostración"]] : []),
         ].map(([key, title]) => (
@@ -95,6 +97,11 @@ export function GameDetails({
           </button>
         ))}
       </div>
+      {tab === "video" && (
+        <div className="game-detail-content">
+          <GameVideo game={game} />
+        </div>
+      )}
       {tab === "overview" && (
         <div className="game-detail-content">
           <p className="game-description">{game.description}</p>

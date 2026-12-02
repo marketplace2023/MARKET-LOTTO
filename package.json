@@ -8,6 +8,7 @@
     "start": "node server/index.mjs",
     "test": "node --test tests/platform.test.mjs tests/tenant-security.test.mjs tests/catalog-ownership.test.mjs tests/three-levels.test.mjs",
     "test:e2e": "npm run build && node tests/e2e.mjs",
+    "catalog:videos": "node tools/record-demos.mjs",
     "catalog:import": "node tools/import-catalog.mjs",
     "backup": "node tools/backup.mjs",
     "build": "tsc -b && vite build --mode marketplace && vite build --mode admin && vite build --mode operator && vite build --mode agency",

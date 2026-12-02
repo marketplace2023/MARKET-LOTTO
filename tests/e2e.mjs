@@ -122,6 +122,23 @@ try {
   await expect(page.locator(".public-catalog .pagination")).toContainText(
     "43 juegos",
   );
+  // Games with a recorded demo show it in their public page, and it plays.
+  const withVideo = page.locator(".public-catalog .catalog-game", {
+    has: page.locator(".catalog-video-tag"),
+  });
+  if (await withVideo.count()) {
+    await withVideo.first().click();
+    const video = page.locator(".game-video video");
+    await expect(video).toBeVisible();
+    await page.waitForFunction(
+      () => document.querySelector(".game-video video")?.currentTime > 0.5,
+    );
+    const src = await video.evaluate((v) => v.currentSrc);
+    const partial = await fetch(src, { headers: { Range: "bytes=0-99" } });
+    if (partial.status !== 206 || partial.headers.get("content-type") !== "video/webm")
+      throw new Error(`El vídeo demo no admite rangos: ${partial.status}`);
+    await page.getByRole("button", { name: "Cerrar" }).first().click();
+  }
   await expect(page.locator(".lp-agency")).toHaveCount(4);
   await page
     .getByRole("button", { name: "Mostrar imagen: Ruleta", exact: true })

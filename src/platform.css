@@ -4142,16 +4142,47 @@ td strong {
 }
 .public-game-detail > p {
   font-size: 0.88rem;
-  color: #7a93b4;
+  color: #c9d6b8;
 }
 .public-game-detail > span {
   display: block;
-  color: #93a8c4;
+  color: #a4b594;
   font-size: 0.75rem;
   margin-top: 13px;
 }
 .public-game-detail > .button {
   margin-top: 25px;
+}
+.game-video {
+  margin: 0 0 25px;
+}
+.game-video video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 8px;
+  background: #0b120c;
+  object-fit: contain;
+}
+.game-video figcaption {
+  margin-top: 8px;
+  font-size: 0.72rem;
+  color: #8f9c86;
+}
+.catalog-video-tag {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 9px;
+  border-radius: 999px;
+  z-index: 1;
+  background: #0b120cd9;
+  color: var(--accent);
+  font-size: 0.68rem;
+  font-weight: 600;
 }
 .application-success {
   padding: 35px;

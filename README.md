@@ -55,6 +55,7 @@ npm run lint         # Análisis estático
 npm run build        # TypeScript y compilación de las cuatro apps en dist/
 npm run backup       # Snapshot local con fecha en backups/
 npm run catalog:import -- "C:\Users\username\demos_2026\vlt"
+npm run catalog:videos -- "C:\Users\username\demos_2026\vlt"   # Vídeo demo de cada juego
 ```
 
 Las pruebas usan directorios temporales. E2E guarda capturas de verificación en `output/`, que no se versiona. Requiere Microsoft Edge instalado; para otro navegador compatible configura `PLAYWRIGHT_CHANNEL`. Los tests no crean cuentas ni modifican la base de tu entorno de trabajo.
@@ -64,6 +65,8 @@ Las pruebas usan directorios temporales. E2E guarda capturas de verificación en
 `tools/import-catalog.mjs` importa metadatos, portadas, motores puros, calibración y referencias PAR. No importa cuentas, credenciales, saldos, el servidor HTTP VLT ni su libro mayor. El proyecto `vlt` queda intacto. Los recursos copiados permiten ejecutar este proyecto sin mantener un servidor VLT aparte.
 
 Los juegos importados empiezan **En revisión**. La referencia de derechos debe verificarse antes de publicar. Las PAR originales son referencias de desarrollo, no certificaciones. La interfaz demo muestra resultados del motor importado con controles simplificados; no reproduce los gabinetes completos ni ofrece apuestas o saldos.
+
+**Vídeos demo.** Cada juego tiene un vídeo corto (`public/catalog/video/<id>.webm`, VP9 1280×720, sin audio) que se muestra en su ficha del marketplace y en la pestaña **Vídeo demo** de las consolas. `npm run catalog:videos` arranca el servidor VLT con datos temporales, abre una sesión demo con créditos sin valor, juega cada partida en su gabinete y graba el resultado; no toca saldos ni el libro mayor del proyecto VLT. Para regrabar solo algunos juegos, añade sus ids: `npm run catalog:videos -- ..\vlt koi-dorado ruleta-eclipse`. Requiere Microsoft Edge y usa el ffmpeg que instala Playwright (o el de la variable `FFMPEG`).
 
 Al actualizar un motor, vuelve a importar, reinicia la API y registra una nueva versión con el checksum actualizado. Si la versión publicada no coincide con el motor importado, su demo queda bloqueada hasta revisar la nueva versión.
 

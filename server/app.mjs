@@ -324,6 +324,7 @@ export async function createApp({
           ".svg": "image/svg+xml",
           ".png": "image/png",
           ".webp": "image/webp",
+          ".webm": "video/webm",
           ".woff2": "font/woff2",
         };
         res.setHeader(
@@ -338,6 +339,24 @@ export async function createApp({
                 `<script>window.__ML_SPACES__=${JSON.stringify(spaceUrls).replace(/</g, "\\u003c")}</script></head>`,
               )
             : readFileSync(file);
+        // Byte ranges let the browser seek inside demo videos.
+        const range = /^bytes=(\d*)-(\d*)$/.exec(req.headers.range || "");
+        if (range && path.extname(file) === ".webm") {
+          const size = content.length;
+          const start = range[1] ? Number(range[1]) : Math.max(0, size - Number(range[2]));
+          const end = range[1] && range[2] ? Math.min(Number(range[2]), size - 1) : size - 1;
+          if (start >= size || start > end) {
+            res.writeHead(416, { "Content-Range": `bytes */${size}` });
+            return res.end();
+          }
+          res.writeHead(206, {
+            "Accept-Ranges": "bytes",
+            "Content-Range": `bytes ${start}-${end}/${size}`,
+            "Content-Length": end - start + 1,
+          });
+          return res.end(method === "HEAD" ? undefined : content.subarray(start, end + 1));
+        }
+        if (path.extname(file) === ".webm") res.setHeader("Accept-Ranges", "bytes");
         res.end(method === "HEAD" ? undefined : content);
         return;
       }
